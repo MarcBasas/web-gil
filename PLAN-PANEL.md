@@ -41,7 +41,7 @@ Orden de la escalera de `/ponytail`: ¿hace falta?, ¿ya existe en el repo?, ¿l
 
 | Necesidad | Lo más perezoso que funciona | Omitido → añadir cuando |
 |---|---|---|
-| **Login** | Cloudflare Access con código al correo (es configuración, no código). La función valida el JWT con el plugin oficial de Access para Pages Functions, o con ~30 líneas de WebCrypto. | Usuarios, contraseñas propias o roles → cuando haya más de un editor. |
+| **Login** | Cloudflare Access con código al correo (es configuración, no código). La función valida el JWT con ~30 líneas de WebCrypto contra las claves públicas del equipo (`<equipo>.cloudflareaccess.com/cdn-cgi/access/certs`, que rotan: no se guardan fijas). | Usuarios, contraseñas propias o roles → cuando haya más de un editor. |
 | **Base de datos** | El propio repositorio: los tres JSON. | Una BD → nunca, con unos 6 proyectos. |
 | **Backend** | Una función del mismo sitio. Sin framework ni Octokit: `fetch` a la API de GitHub. | Un framework → cuando haya más de ~6 rutas. |
 | **Publicar** | Un guardado = **un commit atómico** (API Git Data: blobs → árbol → commit → rama). Deshacer pasa a ser revertir un commit. | La API Contents, archivo a archivo, es más simple pero puede dejar estados a medias (el JSON apuntando a una foto que aún no existe) y lanza varios despliegues. Solo si el atómico se complica. |
@@ -61,7 +61,7 @@ En el código, cada simplificación con un techo conocido lleva un comentario `p
 
 El panel, la API y el login deben estar en el **mismo origen**. Con el panel en GitHub Pages y la función en otro dominio, la cookie de Access sería de terceros y los navegadores las bloquean cada vez más (**hipótesis sin verificar**). Decisión de Marc (10 de noviembre de 2026):
 
-1. **Se construye y se prueba todo en local**, con el mismo runtime que Cloudflare (`wrangler`, que emula la función y sirve `docs/` en un solo origen). Según blogs, Cloudflare recomienda hoy *Workers con Static Assets* para proyectos nuevos y Pages sigue funcionando; **hay que confirmarlo en su documentación oficial** antes de elegir la forma de la función.
+1. **Se construye y se prueba todo en local**, con el mismo runtime que Cloudflare (`wrangler`, que emula la función y sirve `docs/` en un solo origen). **Hecho y comprobado el 10 de noviembre de 2026:** `wrangler.jsonc` + `worker/index.mjs` (Workers con Static Assets). `npx wrangler@4 dev` sirve `docs/` y `/api/*` en `http://localhost:8787`, y la batería entera pasa en verde contra él. La documentación oficial describe cómo servir una carpeta estática y una API en el mismo Worker, pero **no confirma** que Pages esté en desuso ni que Cloudflare recomiende Workers para proyectos nuevos (eso venía de blogs). Se eligió Workers porque está documentado y lo cubre todo.
 2. **Después se migra a Cloudflare** (ver ACUERDOS.md §7) y se verifica en el sitio real lo que en local no existe: Access y su JWT, y los límites del plan gratuito.
 
 **Diseño para poder probar en local sin tocar producción:**
@@ -73,7 +73,8 @@ El panel, la API y el login deben estar en el **mismo origen**. Con el panel en 
 **Vercel complica esto:** no tiene un equivalente gratuito de Access, así que habría que escribir un login propio (enlace mágico por correo, por ejemplo). Es más código y más superficie de seguridad. Es un punto más a favor de Cloudflare, además de que el plan gratuito de Vercel es solo para uso no comercial.
 
 **Lo que dice la documentación de Cloudflare** (comprobado en una búsqueda): una función detrás de Access **debe validar el JWT** de la cabecera `Cf-Access-Jwt-Assertion` (emisor, audiencia y caducidad). Proteger solo en el borde no basta, y conviene cerrar el acceso directo por `*.pages.dev` o `*.workers.dev`.
-**Sin verificar:** cómo se acota Access a `/admin` y `/api` en un mismo dominio, y los límites del plan gratuito.
+**Documentado (10 de noviembre de 2026):** Access se puede aplicar a un nombre de host o a una ruta de un Worker; la doc recomienda validar la cabecera `Cf-Access-Jwt-Assertion` (no la cookie) comprobando emisor (`iss`) y audiencia (`aud`); la caducidad (`exp`) la validamos nosotros. Hay también Access a nivel de Worker (`ctx.access`), pero protege **todas** las rutas del Worker, incluida la web pública, así que no sirve aquí. Límites del plan gratuito: 100.000 peticiones al día, **50 subpeticiones por invocación**, **10 ms de CPU** por petición (la espera de red no cuenta) y los archivos estáticos son gratis.
+**Sin verificar:** que Access (o su plan gratuito) permita acotar justo `/admin` y `/api` en este caso, y si cerrar el acceso directo por `workers.dev` hace falta o ya viene cubierto (la doc no lo dice). Se comprueba en la fase 4.
 
 ## 5. Flujo de un guardado
 
@@ -99,8 +100,8 @@ Cada fase es útil por sí sola y tiene un criterio de «hecha» y una compuerta
 
 - ✅ **Versionar la batería de pruebas** (hecho el 10 de noviembre de 2026). Vive en `tests/`: la foto fija del tablero (la que prueba que no cambia nada), los escenarios del tablero y el tope, los idiomas y el scroll, la redirección y el validador. Única dependencia de desarrollo: `playwright-core`, que usa el Edge o Chrome ya instalado. El `package.json` está dentro de `tests/`, no en la raíz. Ver `tests/README.md`.
 - ✅ **Extraer la validación** a una función pura (hecho): `docs/assets/js/validate.mjs` (sin `fs`, `path` ni `Buffer`; vive en `docs/` porque el panel la importará desde el navegador). `tools/validate-content.mjs` quedó como envoltorio que lee el disco. La salida es idéntica byte a byte a la anterior.
-- **Montar el entorno local** (§4): `wrangler` como herramienta de desarrollo (se ejecuta con `npx`, sin dependencia de producción) sirviendo `docs/` y la función en un solo origen.
-- *Hecha cuando:* un solo comando pasa todas las pruebas en local.
+- ✅ **Montar el entorno local** (hecho, §4): `wrangler` como herramienta de desarrollo (se ejecuta con `npx wrangler@4 dev`, sin `package.json` ni dependencia de producción) sirviendo `docs/` y la función en un solo origen.
+- ✅ *Hecha cuando:* un solo comando pasa todas las pruebas en local (`node tests/run.cjs`; también `BASE=http://127.0.0.1:8787 node tests/run.cjs` contra `wrangler dev`). **Fase 0 completa.**
 
 **Fase 1: spike de una sesión, sin interfaz, en local**
 
@@ -162,7 +163,7 @@ Aunque todo lo demás se recorte: la validación en el servidor, la autenticaci�
 | Qué | Cómo se comprueba | Verificado |
 |---|---|---|
 | Access acotado a `/admin` y `/api` en el mismo dominio, y acceso directo por `workers.dev` o `pages.dev` cerrado | Fase 4 (solo se puede probar tras migrar) | No |
-| Número de subpeticiones por invocación en el plan gratuito, frente a las fotos de un guardado (cada foto es una llamada a GitHub) | Mirar los límites oficiales y probar con 20 y con 40 fotos; si no cabe, guardar por lotes | No |
+| Límite documentado de **50 subpeticiones** por invocación, frente a las fotos de un guardado: cada foto es una llamada a GitHub y el resto del commit son unas 6 más (estimación), así que el techo teórico son unas 44 fotos. Además, **10 ms de CPU**: decodificar base64 y validar muchas fotos puede no caber | Probar en Cloudflare real con 20 y con 40 fotos (en `wrangler dev` no se aplica el límite de CPU); si no cabe, guardar por lotes | Límites leídos en la doc; **prueba real pendiente** |
 | Permisos exactos del token de GitHub (acceso a un solo repo, escritura de contenido) y su caducidad | Documentación de GitHub y prueba | No |
 | Fotos de móvil en HEIC: el navegador puede no decodificarlas | Probar con el móvil de Gil | No |
 | Peso final por foto (objetivo: menos de ~500 KB) y tiempo de subida con su conexión | Prueba real | No |

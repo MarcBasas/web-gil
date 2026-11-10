@@ -168,6 +168,8 @@ README.md               guía técnica
 tools/
   validate-content.mjs  validador del contenido (línea de comandos, sin dependencias)
 tests/                  batería de pruebas (solo desarrollo; ver tests/README.md)
+worker/                 función de Cloudflare (hoy solo /api/ping; aquí irá la API del panel)
+wrangler.jsonc          configuración de Cloudflare: sirve docs/ y worker/ en un solo origen
 docs/                   lo que se publica
   index.html            Taller (la web)
   content/              los datos: site.json, projects.json, about.json

@@ -7,3 +7,7 @@ PORTFOLI GIL 2026.pdf
 graft/
 node_modules/
 .ignore
+
+# Cloudflare en local: caché de wrangler y secretos de desarrollo (nunca al repo)
+.wrangler/
+.dev.vars*

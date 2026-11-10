@@ -1,0 +1,12 @@
+// Configuración de Cloudflare Workers (plan gratuito): sirve docs/ y, en el mismo origen, la API de /api/*.
+// En local: npx wrangler@4 dev   (http://localhost:8787). Los secretos locales van en .dev.vars (fuera del repo).
+{
+  "name": "web-gil",
+  "main": "worker/index.mjs",
+  "compatibility_date": "2026-11-10",
+  "assets": {
+    // Un archivo que existe en docs/ se sirve sin invocar el Worker; lo demás pasa por worker/index.mjs.
+    "directory": "./docs",
+    "binding": "ASSETS"
+  }
+}
