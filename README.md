@@ -80,7 +80,7 @@ Taller no lleva el contenido escrito en el código: lo lee de `docs/content/`. C
 node tools/validate-content.mjs
 ```
 
-No necesita instalar nada. Da **ERROR** (no publicar) si: hay más fotos marcadas que el tope, falta una imagen, `w`/`h` no coinciden con la foto real, falta un texto alternativo en catalán, la categoría no existe, un `id` está repetido, o un JSON está roto. Da **AVISO** (no bloquea) por traducciones que faltan, imágenes sin usar, archivos de más de 1,5 MB o `boardSize` fuera de rango.
+No necesita instalar nada. Las reglas están en `docs/assets/js/validate.mjs` (las compartirán el panel y el servidor); la herramienta solo lee los archivos. Da **ERROR** (no publicar) si: hay más fotos marcadas que el tope, falta una imagen, `w`/`h` no coinciden con la foto real, falta un texto alternativo en catalán, la categoría no existe, un `id` está repetido, o un JSON está roto. Da **AVISO** (no bloquea) por traducciones que faltan, imágenes sin usar, archivos de más de 1,5 MB o `boardSize` fuera de rango.
 
 > Paper y Sala **no** usan estos archivos: siguen leyendo `docs/assets/js/works.js`, congelados como estaban. Los cambios en `content/` no les afectan.
 

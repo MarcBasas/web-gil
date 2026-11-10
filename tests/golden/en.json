@@ -1,0 +1,539 @@
+{
+ "html": {
+  "lang": "en",
+  "title": "Gil Farrés · Workshop"
+ },
+ "filters": [
+  "All",
+  "Installations",
+  "Set design",
+  "FARS"
+ ],
+ "pieces": [
+  {
+   "pid": "rec0",
+   "i": 0,
+   "left": 2362.7,
+   "top": 1343.3,
+   "width": 419.4,
+   "alt": "Set made of stacked blue plastic crates, with wooden chairs, an orange column and a pink one.",
+   "cap": "Rec.0 Festival, 2026",
+   "src": "http://127.0.0.1:50464/assets/img/rec0-1.jpg"
+  },
+  {
+   "pid": "encesa",
+   "i": 0,
+   "left": 1034.2,
+   "top": 46.8,
+   "width": 511.7,
+   "alt": "A large white rock-shaped piece floats above the square, with a figure beneath it and people around.",
+   "cap": "Christmas lights switch-on, 2025",
+   "src": "http://127.0.0.1:50464/assets/img/encesa-1.jpg"
+  },
+  {
+   "pid": "buit",
+   "i": 0,
+   "left": 206.2,
+   "top": 1563.4,
+   "width": 512.4,
+   "alt": "Translucent inflatable piece of interlaced tubes inside an old room with wooden beams.",
+   "cap": "Omplint el buit, 2025",
+   "src": "http://127.0.0.1:50464/assets/img/buit-1.jpg"
+  },
+  {
+   "pid": "encesa",
+   "i": 2,
+   "left": 1344.9,
+   "top": 974.3,
+   "width": 495.4,
+   "alt": "The piece glows above the crowd, who hold up their phones to photograph it.",
+   "cap": "Christmas lights switch-on, 2025",
+   "src": "http://127.0.0.1:50464/assets/img/encesa-3.jpg"
+  },
+  {
+   "pid": "balloon",
+   "i": 2,
+   "left": 733,
+   "top": 940.7,
+   "width": 489.6,
+   "alt": "Two people look at the wooden plinths in front of the inflatable dome.",
+   "cap": "European Balloon Festival, 2026",
+   "src": "http://127.0.0.1:50464/assets/img/balloon-3.jpg"
+  },
+  {
+   "pid": "balloon",
+   "i": 3,
+   "left": 1991.3,
+   "top": 166.7,
+   "width": 487.9,
+   "alt": "The white translucent inflatable tubes seen up close, inside the structure.",
+   "cap": "European Balloon Festival, 2026",
+   "src": "http://127.0.0.1:50464/assets/img/balloon-4.jpg"
+  },
+  {
+   "pid": "buit",
+   "i": 1,
+   "left": 2674.6,
+   "top": 804.1,
+   "width": 483,
+   "alt": "A grey inflatable tube follows the course of the Rec between stone walls and vegetation.",
+   "cap": "Omplint el buit, 2025",
+   "src": "http://127.0.0.1:50464/assets/img/buit-2.jpg"
+  },
+  {
+   "pid": "buit",
+   "i": 3,
+   "left": 1139.9,
+   "top": 1426.5,
+   "width": 482.3,
+   "alt": "A lit inflatable knot at night in front of a stone wall.",
+   "cap": "Omplint el buit, 2025",
+   "src": "http://127.0.0.1:50464/assets/img/buit-4.jpg"
+  },
+  {
+   "pid": "balloon",
+   "i": 1,
+   "left": 435.3,
+   "top": 222.8,
+   "width": 482.2,
+   "alt": "White inflatable dome with an orange base in a hall with large windows; in front, two wooden plinths with an open book.",
+   "cap": "European Balloon Festival, 2026",
+   "src": "http://127.0.0.1:50464/assets/img/balloon-2.jpg"
+  },
+  {
+   "pid": "balloon",
+   "i": 0,
+   "left": 1769.9,
+   "top": 1871.4,
+   "width": 480.5,
+   "alt": "Translucent white inflatable piece inside a large inflatable structure in greenish tones.",
+   "cap": "European Balloon Festival, 2026",
+   "src": "http://127.0.0.1:50464/assets/img/balloon-1.jpg"
+  },
+  {
+   "pid": "encesa",
+   "i": 3,
+   "left": 1941.4,
+   "top": 596.4,
+   "width": 496.5,
+   "alt": "The piece floating above the square at night, with coloured balloons among the audience.",
+   "cap": "Christmas lights switch-on, 2025",
+   "src": "http://127.0.0.1:50464/assets/img/encesa-4.jpg"
+  },
+  {
+   "pid": "rec0",
+   "i": 1,
+   "left": 1260.7,
+   "top": 510,
+   "width": 474.7,
+   "alt": "Audience seated at a concert, with the blue crates and coloured columns behind.",
+   "cap": "Rec.0 Festival, 2026",
+   "src": "http://127.0.0.1:50464/assets/img/rec0-2.jpg"
+  },
+  {
+   "pid": "rec0",
+   "i": 2,
+   "left": 23,
+   "top": 1066.4,
+   "width": 477.5,
+   "alt": "A small wooden house covered in blue crates, serving as a bus stop, with a bus behind.",
+   "cap": "Rec.0 Festival, 2026",
+   "src": "http://127.0.0.1:50464/assets/img/rec0-3.jpg"
+  },
+  {
+   "pid": "encesa",
+   "i": 1,
+   "left": 2681.1,
+   "top": 265.2,
+   "width": 471.9,
+   "alt": "The lit piece hangs over the tree-lined avenue strung with lights, above a crowd.",
+   "cap": "Christmas lights switch-on, 2025",
+   "src": "http://127.0.0.1:50464/assets/img/encesa-2.jpg"
+  },
+  {
+   "pid": "buit",
+   "i": 2,
+   "left": 1186.4,
+   "top": 1809.3,
+   "width": 439.9,
+   "alt": "A white inflatable tube with a knot stretches across the grass, with the neighbourhood behind.",
+   "cap": "Omplint el buit, 2025",
+   "src": "http://127.0.0.1:50464/assets/img/buit-3.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 0,
+   "left": 128.7,
+   "top": 57,
+   "width": 273.3,
+   "alt": "FARS logo: the letters F, A, R and S frame a black figure with a spiked crest.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-logo.png"
+  },
+  {
+   "pid": "fars",
+   "i": 7,
+   "left": 1861.1,
+   "top": 1427.4,
+   "width": 446.9,
+   "alt": "Three coloured pieces: a blue pill, a red star and a small orange figure.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-objectes.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 18,
+   "left": 1980.4,
+   "top": 1006.4,
+   "width": 254.4,
+   "alt": "Black zip-up sweatshirt with a hooded figure in white, with the FARS logo.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-dessuadora-negra.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 17,
+   "left": 2828,
+   "top": 1259.4,
+   "width": 272.4,
+   "alt": "Orange T-shirt with the FARS logo drawn in red lines.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-taronja.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 12,
+   "left": 340.9,
+   "top": 640.2,
+   "width": 273.8,
+   "alt": "Pink T-shirt with a face in relief and the name FARS handwritten.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-rosa-1.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 14,
+   "left": 959.3,
+   "top": 444.2,
+   "width": 253.8,
+   "alt": "White T-shirt with three coloured figures, laid on a patterned rug.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-catifa-blanca.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 3,
+   "left": 182.6,
+   "top": 1977.6,
+   "width": 429.6,
+   "alt": "Line drawing of a rifle and an umbrella with bursting stars.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-arma-paraigua.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 25,
+   "left": 776.4,
+   "top": 1313.6,
+   "width": 277.7,
+   "alt": "Blue, grey and orange leather wallets with engraved figures and lettering.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-carteres-2.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 22,
+   "left": 2670.3,
+   "top": 2002.3,
+   "width": 425.5,
+   "alt": "The FARS logo in white over a night photograph of a promenade with palm trees.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-banner.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 10,
+   "left": 1654.8,
+   "top": 86.2,
+   "width": 230.1,
+   "alt": "White T-shirt with three figures and the FARS logo in chrome lettering.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-lletres.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 11,
+   "left": 2929.7,
+   "top": 1614.4,
+   "width": 223.6,
+   "alt": "White T-shirt with a hooded black figure with ears and the FARS logo.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-mascara.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 19,
+   "left": 775.4,
+   "top": 1888.4,
+   "width": 249.7,
+   "alt": "Camouflage zip-up sweatshirt with the FARS logo in red, front view.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-dessuadora-camuflatge-davant.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 6,
+   "left": 2556.2,
+   "top": 613.9,
+   "width": 406.6,
+   "alt": "Three black figures in motion, in ink.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-figures-negres.png"
+  },
+  {
+   "pid": "fars",
+   "i": 24,
+   "left": 2299,
+   "top": 974.3,
+   "width": 250.8,
+   "alt": "Four coloured leather wallets with the FARS star engraved, on a green cutting mat.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-carteres-1.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 15,
+   "left": 37.4,
+   "top": 524.3,
+   "width": 235.5,
+   "alt": "Navy T-shirt with three coloured figures, laid on a patterned rug.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-catifa-blava.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 20,
+   "left": 856.3,
+   "top": 1613.8,
+   "width": 242.1,
+   "alt": "The same camouflage sweatshirt, seen from behind, with a red figure.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-dessuadora-camuflatge-darrera.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 13,
+   "left": 2933.5,
+   "top": 19.5,
+   "width": 238.3,
+   "alt": "Pink T-shirt with a face printed in black and the name FARS handwritten.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-rosa-2.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 8,
+   "left": 715.5,
+   "top": 602.6,
+   "width": 196.9,
+   "alt": "White T-shirt with the FARS logo and a bulldog.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-bulldog.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 16,
+   "left": 2413.5,
+   "top": 2001,
+   "width": 203.6,
+   "alt": "Red T-shirt with a circle of stars around the FARS logo.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-vermella.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 5,
+   "left": 28.7,
+   "top": 822.4,
+   "width": 264.3,
+   "alt": "Ink drawing of a schematic face inside a frame.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-cara.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 9,
+   "left": 11.7,
+   "top": 1615.1,
+   "width": 159.9,
+   "alt": "White T-shirt with three crested figures in colour.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-figures.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 23,
+   "left": 715,
+   "top": 9.1,
+   "width": 237.2,
+   "alt": "Red leather wallet with metal studs and the FARS star in relief.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-cartera-vermella.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 21,
+   "left": 2612.2,
+   "top": 70.2,
+   "width": 246,
+   "alt": "Three crested figures holding hands, in an ink drawing.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-figures-dibuix.png"
+  },
+  {
+   "pid": "fars",
+   "i": 4,
+   "left": 1741.3,
+   "top": 1688.7,
+   "width": 229.1,
+   "alt": "A red bulldog with four circles bearing the letters F, A, R and S.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-bulldog.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 2,
+   "left": 541.4,
+   "top": 1035.5,
+   "width": 161.1,
+   "alt": "The same star in relief, with a glossy, inflated look.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-estrella-3d.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 1,
+   "left": 1669.1,
+   "top": 1378.1,
+   "width": 142.5,
+   "alt": "Eight-pointed star with a black outline and lettering in the centre.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-estrella.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 26,
+   "left": 1,
+   "top": 1903.8,
+   "width": 121.8,
+   "alt": "A pile of coloured leather wallets on a wooden table.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-carteres-munt.jpg"
+  }
+ ],
+ "art": [
+  {
+   "left": 2120.1,
+   "top": 1452.8,
+   "width": 626.3,
+   "orange": false,
+   "src": "http://127.0.0.1:50464/assets/stickers/fars-logo.png"
+  },
+  {
+   "left": 2716.9,
+   "top": 499.4,
+   "width": 700,
+   "orange": false,
+   "src": "http://127.0.0.1:50464/assets/stickers/fars-figures-dibuix.png"
+  },
+  {
+   "left": 1568.8,
+   "top": 2023,
+   "width": 362.7,
+   "orange": false,
+   "src": "http://127.0.0.1:50464/assets/stickers/fars-estrella-3d.jpg"
+  },
+  {
+   "left": 864.9,
+   "top": 858.2,
+   "width": 520,
+   "orange": false,
+   "src": "http://127.0.0.1:50464/assets/stickers/fars-cara.jpg"
+  },
+  {
+   "left": 610.9,
+   "top": 1415.1,
+   "width": 920,
+   "orange": true,
+   "src": "http://127.0.0.1:50464/assets/stickers/fars-arma-paraigua.jpg"
+  },
+  {
+   "left": 2170.2,
+   "top": 27.1,
+   "width": 414.5,
+   "orange": true,
+   "src": "http://127.0.0.1:50464/assets/stickers/fars-estrella.jpg"
+  },
+  {
+   "left": 730.3,
+   "top": 43.9,
+   "width": 820,
+   "orange": true,
+   "src": "http://127.0.0.1:50464/assets/stickers/fars-figures-negres.png"
+  }
+ ],
+ "tile": [
+  "3200px",
+  "2200px"
+ ],
+ "start": "translate3d(-360px, -1810px, 0px)",
+ "list": "\n      \n        \n          European Balloon Festival installation\n          Installation of the inflatable piece “Omplint el buit” at the European Balloon Festival, in collaboration with Iglusdevent.\n          Igualada, Barcelona, 2026\n        \n        \n          \n        \n      \n      \n        \n          Omplint el buit\n          A project about past life in Igualada’s Rec neighbourhood. A series of inflatable installations.\n          Igualada, Barcelona, 2025\n        \n        \n          \n        \n      \n      \n        \n          Rec.0 Festival\n          Design and production of spaces for the Rec.0 festival.\n          Igualada, Barcelona, 2026\n        \n        \n          \n        \n      \n      \n        \n          Igualada Christmas lights switch-on\n          Set design and production for the Igualada Christmas lights switch-on. Commissioned by the Igualada City Council.\n          Igualada, Barcelona, 2025\n        \n        \n          \n        \n      \n      \n        \n          FARS\n          A personal accessories label, understood as a space for research, experimentation and personal creation, where materials, techniques and concepts can be explored outside professional commissions.\n          Brand concept, 2024\n        \n        \n          \n        \n      ",
+ "listImgs": [
+  "Translucent white inflatable piece inside a large inflatable structure in greenish tones.",
+  "White inflatable dome with an orange base in a hall with large windows; in front, two wooden plinths with an open book.",
+  "Two people look at the wooden plinths in front of the inflatable dome.",
+  "The white translucent inflatable tubes seen up close, inside the structure.",
+  "Translucent inflatable piece of interlaced tubes inside an old room with wooden beams.",
+  "A grey inflatable tube follows the course of the Rec between stone walls and vegetation.",
+  "A white inflatable tube with a knot stretches across the grass, with the neighbourhood behind.",
+  "A lit inflatable knot at night in front of a stone wall.",
+  "Set made of stacked blue plastic crates, with wooden chairs, an orange column and a pink one.",
+  "Audience seated at a concert, with the blue crates and coloured columns behind.",
+  "A small wooden house covered in blue crates, serving as a bus stop, with a bus behind.",
+  "A large white rock-shaped piece floats above the square, with a figure beneath it and people around.",
+  "The lit piece hangs over the tree-lined avenue strung with lights, above a crowd.",
+  "The piece glows above the crowd, who hold up their phones to photograph it.",
+  "The piece floating above the square at night, with coloured balloons among the audience.",
+  "FARS logo: the letters F, A, R and S frame a black figure with a spiked crest.",
+  "Eight-pointed star with a black outline and lettering in the centre.",
+  "The same star in relief, with a glossy, inflated look.",
+  "Line drawing of a rifle and an umbrella with bursting stars.",
+  "A red bulldog with four circles bearing the letters F, A, R and S.",
+  "Ink drawing of a schematic face inside a frame.",
+  "Three black figures in motion, in ink.",
+  "Three coloured pieces: a blue pill, a red star and a small orange figure.",
+  "White T-shirt with the FARS logo and a bulldog.",
+  "White T-shirt with three crested figures in colour.",
+  "White T-shirt with three figures and the FARS logo in chrome lettering.",
+  "White T-shirt with a hooded black figure with ears and the FARS logo.",
+  "Pink T-shirt with a face in relief and the name FARS handwritten.",
+  "Pink T-shirt with a face printed in black and the name FARS handwritten.",
+  "White T-shirt with three coloured figures, laid on a patterned rug.",
+  "Navy T-shirt with three coloured figures, laid on a patterned rug.",
+  "Red T-shirt with a circle of stars around the FARS logo.",
+  "Orange T-shirt with the FARS logo drawn in red lines.",
+  "Black zip-up sweatshirt with a hooded figure in white, with the FARS logo.",
+  "Camouflage zip-up sweatshirt with the FARS logo in red, front view.",
+  "The same camouflage sweatshirt, seen from behind, with a red figure.",
+  "Three crested figures holding hands, in an ink drawing.",
+  "The FARS logo in white over a night photograph of a promenade with palm trees.",
+  "Red leather wallet with metal studs and the FARS star in relief.",
+  "Four coloured leather wallets with the FARS star engraved, on a green cutting mat.",
+  "Blue, grey and orange leather wallets with engraved figures and lettering.",
+  "A pile of coloured leather wallets on a wooden table."
+ ],
+ "about": "\n      Close\n      \n        Gil Farrés Hernàndez\n        Igualada, Barcelona\n        I graduated in Arts and Design from the Escola Massana in 2025. I am a creative, curious person with an open mind towards new trends and forms of expression. I am interested in researching and innovating from the present, always taking artistic and cultural trends as a starting point for developing new ideas and projects.My experience in fields as diverse as analogue, handcrafted and digital work has given me a cross-disciplinary outlook and let me explore different ways of understanding and materialising creativity. This combination of techniques and perspectives allows me to adapt to different working processes and find new ways of solving and developing projects.I have taken part in artistic, cultural and production projects, such as my own project “Omplint el buit”, currently live and on show at the Balloon Festival, and as assistant creative director and producer at the Rec.0 festival in Igualada. I have also designed and produced sets for a range of projects, exploring the relationship between space, materials and visual narrative.I am currently looking to keep growing professionally and broaden my knowledge, discovering new fields, techniques and ways of working that let me keep developing projects with a creative, contemporary and experimental outlook.\n        Education\n          2025University degree in Arts and Design, Escola Massana, Barcelona2020Arts baccalaureate, IES Joan Mercader, Igualada\n        Experience\n          2024Production of accessories for a personal label (@gfars_)2024Set design and production for the show “Hamlet”, by Albert Pla and Peyu2025Presentation of the project “Omplint el buit” (installation)2025Set design and production for the Igualada Christmas lights switch-on, for the Igualada City Council2026Assistant creative director and producer at the Rec.0 festival2026Installation “Omplint el buit” at the European Balloon Festival, in collaboration with Iglusdevent\n        gilfarres@gmail.com\n          @gfars_\n      ",
+ "aboutAlt": "Portrait of Gil Farrés.",
+ "mail": "mailto:gilfarres@gmail.com",
+ "problems": []
+}

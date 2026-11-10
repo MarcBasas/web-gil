@@ -90,7 +90,7 @@ Las otras dos propuestas siguen en el repositorio, pero **quedan «mudas»**: na
 - Un **panel propio y pequeño** con tres espacios: Sobre mí, Proyectos y Tablero. No se usa un CMS genérico porque ninguno ofrece bien «elegir N entre todas las fotos con contador y tope».
 - **Sin servidor que mantener.** Una función serverless (por ejemplo un Cloudflare Worker) guarda un token de GitHub y publica los cambios de Gil con un commit. Gil **no necesitaría cuenta de GitHub**.
 - **Acceso por código al correo** (por ejemplo con Cloudflare Access, gratis por debajo de 50 usuarios). Está por confirmar que encaje con una función serverless.
-- **Matiz posterior (ver el plan):** panel, API y login deben estar en el **mismo origen**, así que el panel se construye **después de migrar a Cloudflare**, no mientras la web siga en GitHub Pages. Esto matiza el orden que se daba por supuesto aquí.
+- **Matiz posterior (ver el plan):** panel, API y login deben estar en el **mismo origen**, así que no puede vivir en GitHub Pages. **Decidido el 10 de noviembre de 2026:** el panel se construye y se prueba primero todo en local (mismo origen en `localhost`) y solo después se migra a Cloudflare, plan gratuito. Ver PLAN-PANEL.md §4.
 - **Las fotos se reducen en el navegador** antes de subirlas. Así los originales a máxima resolución nunca llegan al repositorio, y no hace falta un proceso de imágenes aparte.
 - **Validación en dos sitios:** en el panel (para avisar a Gil) y en el servidor (porque lo que llega del navegador no es de fiar). Si algo falla, no se publica y la web sigue como estaba.
 
@@ -166,13 +166,14 @@ Estimación aproximada para las fases 2 a 4: **tres o cuatro sesiones** de traba
 ACUERDOS.md             este documento
 README.md               guía técnica
 tools/
-  validate-content.mjs  validador del contenido (sin dependencias)
+  validate-content.mjs  validador del contenido (línea de comandos, sin dependencias)
+tests/                  batería de pruebas (solo desarrollo; ver tests/README.md)
 docs/                   lo que se publica
   index.html            Taller (la web)
   content/              los datos: site.json, projects.json, about.json
   assets/
     css/                base.css, viewer.css, taller.css
-    js/                 data.js, i18n.js, taller.js, viewer.js, works.js (solo Paper y Sala)
+    js/                 data.js, i18n.js, taller.js, viewer.js, validate.mjs (reglas de validación), works.js (solo Paper y Sala)
     img/                fotos de proyectos y retrato
     stickers/           dibujos del fondo (fijos)
     fonts/              Jost (autoalojada)

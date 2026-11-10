@@ -1,0 +1,12 @@
+{
+  "name": "web-gil-tests",
+  "private": true,
+  "description": "Bateria de proves de la web de Gil. Nomes desenvolupament; la web no depen d'aixo.",
+  "scripts": {
+    "test": "node run.cjs",
+    "golden:update": "node golden.cjs --update"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.0"
+  }
+}

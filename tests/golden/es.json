@@ -1,0 +1,539 @@
+{
+ "html": {
+  "lang": "es",
+  "title": "Gil Farrés · Taller"
+ },
+ "filters": [
+  "Todo",
+  "Instalaciones",
+  "Escenografía",
+  "FARS"
+ ],
+ "pieces": [
+  {
+   "pid": "rec0",
+   "i": 0,
+   "left": 2362.7,
+   "top": 1343.3,
+   "width": 419.4,
+   "alt": "Escenografía de cajas de plástico azules apiladas, con sillas de madera, una columna naranja y una rosa.",
+   "cap": "Festival Rec.0, 2026",
+   "src": "http://127.0.0.1:50464/assets/img/rec0-1.jpg"
+  },
+  {
+   "pid": "encesa",
+   "i": 0,
+   "left": 1034.2,
+   "top": 46.8,
+   "width": 511.7,
+   "alt": "Una gran pieza blanca con forma de roca flota sobre la plaza, con una figura debajo y la gente alrededor.",
+   "cap": "Encendido de luces de Navidad, 2025",
+   "src": "http://127.0.0.1:50464/assets/img/encesa-1.jpg"
+  },
+  {
+   "pid": "buit",
+   "i": 0,
+   "left": 206.2,
+   "top": 1563.4,
+   "width": 512.4,
+   "alt": "Pieza hinchable translúcida de tubos entrelazados dentro de una antigua sala con vigas de madera.",
+   "cap": "Omplint el buit, 2025",
+   "src": "http://127.0.0.1:50464/assets/img/buit-1.jpg"
+  },
+  {
+   "pid": "encesa",
+   "i": 2,
+   "left": 1344.9,
+   "top": 974.3,
+   "width": 495.4,
+   "alt": "La pieza brilla sobre la gente, que levanta los móviles para fotografiarla.",
+   "cap": "Encendido de luces de Navidad, 2025",
+   "src": "http://127.0.0.1:50464/assets/img/encesa-3.jpg"
+  },
+  {
+   "pid": "balloon",
+   "i": 2,
+   "left": 733,
+   "top": 940.7,
+   "width": 489.6,
+   "alt": "Dos personas observan los pedestales de madera frente a la cúpula hinchable.",
+   "cap": "European Balloon Festival, 2026",
+   "src": "http://127.0.0.1:50464/assets/img/balloon-3.jpg"
+  },
+  {
+   "pid": "balloon",
+   "i": 3,
+   "left": 1991.3,
+   "top": 166.7,
+   "width": 487.9,
+   "alt": "Los tubos hinchables blancos y translúcidos vistos de cerca, dentro de la estructura.",
+   "cap": "European Balloon Festival, 2026",
+   "src": "http://127.0.0.1:50464/assets/img/balloon-4.jpg"
+  },
+  {
+   "pid": "buit",
+   "i": 1,
+   "left": 2674.6,
+   "top": 804.1,
+   "width": 483,
+   "alt": "Un tubo hinchable gris sigue el curso del Rec entre muros de piedra y vegetación.",
+   "cap": "Omplint el buit, 2025",
+   "src": "http://127.0.0.1:50464/assets/img/buit-2.jpg"
+  },
+  {
+   "pid": "buit",
+   "i": 3,
+   "left": 1139.9,
+   "top": 1426.5,
+   "width": 482.3,
+   "alt": "Un nudo hinchable iluminado de noche frente a un muro de piedra.",
+   "cap": "Omplint el buit, 2025",
+   "src": "http://127.0.0.1:50464/assets/img/buit-4.jpg"
+  },
+  {
+   "pid": "balloon",
+   "i": 1,
+   "left": 435.3,
+   "top": 222.8,
+   "width": 482.2,
+   "alt": "Cúpula hinchable blanca con la base naranja en una nave con ventanales; delante, dos pedestales de madera con un libro abierto.",
+   "cap": "European Balloon Festival, 2026",
+   "src": "http://127.0.0.1:50464/assets/img/balloon-2.jpg"
+  },
+  {
+   "pid": "balloon",
+   "i": 0,
+   "left": 1769.9,
+   "top": 1871.4,
+   "width": 480.5,
+   "alt": "Pieza hinchable translúcida y blanca en el interior de una gran estructura hinchable de tonos verdosos.",
+   "cap": "European Balloon Festival, 2026",
+   "src": "http://127.0.0.1:50464/assets/img/balloon-1.jpg"
+  },
+  {
+   "pid": "encesa",
+   "i": 3,
+   "left": 1941.4,
+   "top": 596.4,
+   "width": 496.5,
+   "alt": "La pieza flotando sobre la plaza de noche, con globos de colores entre el público.",
+   "cap": "Encendido de luces de Navidad, 2025",
+   "src": "http://127.0.0.1:50464/assets/img/encesa-4.jpg"
+  },
+  {
+   "pid": "rec0",
+   "i": 1,
+   "left": 1260.7,
+   "top": 510,
+   "width": 474.7,
+   "alt": "Público sentado ante un concierto, con las cajas azules y las columnas de colores al fondo.",
+   "cap": "Festival Rec.0, 2026",
+   "src": "http://127.0.0.1:50464/assets/img/rec0-2.jpg"
+  },
+  {
+   "pid": "rec0",
+   "i": 2,
+   "left": 23,
+   "top": 1066.4,
+   "width": 477.5,
+   "alt": "Una pequeña casa de madera cubierta de cajas azules, a modo de parada de autobús, con un autobús al fondo.",
+   "cap": "Festival Rec.0, 2026",
+   "src": "http://127.0.0.1:50464/assets/img/rec0-3.jpg"
+  },
+  {
+   "pid": "encesa",
+   "i": 1,
+   "left": 2681.1,
+   "top": 265.2,
+   "width": 471.9,
+   "alt": "La pieza iluminada cuelga sobre la avenida de árboles con luces, entre una multitud.",
+   "cap": "Encendido de luces de Navidad, 2025",
+   "src": "http://127.0.0.1:50464/assets/img/encesa-2.jpg"
+  },
+  {
+   "pid": "buit",
+   "i": 2,
+   "left": 1186.4,
+   "top": 1809.3,
+   "width": 439.9,
+   "alt": "Un tubo hinchable blanco con un nudo se extiende sobre la hierba, con el barrio al fondo.",
+   "cap": "Omplint el buit, 2025",
+   "src": "http://127.0.0.1:50464/assets/img/buit-3.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 0,
+   "left": 128.7,
+   "top": 57,
+   "width": 273.3,
+   "alt": "Logotipo FARS: las letras F, A, R y S bordean una figura negra con cresta de espigas.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-logo.png"
+  },
+  {
+   "pid": "fars",
+   "i": 7,
+   "left": 1861.1,
+   "top": 1427.4,
+   "width": 446.9,
+   "alt": "Tres piezas de color: una pastilla azul, una estrella roja y una figurita naranja.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-objectes.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 18,
+   "left": 1980.4,
+   "top": 1006.4,
+   "width": 254.4,
+   "alt": "Sudadera negra con cremallera y una figura encapuchada en blanco, con el logotipo FARS.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-dessuadora-negra.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 17,
+   "left": 2828,
+   "top": 1259.4,
+   "width": 272.4,
+   "alt": "Camiseta naranja con el logotipo FARS dibujado con líneas rojas.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-taronja.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 12,
+   "left": 340.9,
+   "top": 640.2,
+   "width": 273.8,
+   "alt": "Camiseta rosa con un rostro en relieve y el nombre FARS escrito a mano.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-rosa-1.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 14,
+   "left": 959.3,
+   "top": 444.2,
+   "width": 253.8,
+   "alt": "Camiseta blanca con tres figuras de colores, sobre una alfombra estampada.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-catifa-blanca.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 3,
+   "left": 182.6,
+   "top": 1977.6,
+   "width": 429.6,
+   "alt": "Dibujo a línea de un fusil y un paraguas con estrellas que estallan.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-arma-paraigua.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 25,
+   "left": 776.4,
+   "top": 1313.6,
+   "width": 277.7,
+   "alt": "Carteras de piel azules, grises y naranjas con figuras y letras grabadas.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-carteres-2.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 22,
+   "left": 2670.3,
+   "top": 2002.3,
+   "width": 425.5,
+   "alt": "El logotipo FARS en blanco sobre una fotografía nocturna de un paseo con palmeras.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-banner.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 10,
+   "left": 1654.8,
+   "top": 86.2,
+   "width": 230.1,
+   "alt": "Camiseta blanca con tres figuras y el logotipo FARS en letras cromadas.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-lletres.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 11,
+   "left": 2929.7,
+   "top": 1614.4,
+   "width": 223.6,
+   "alt": "Camiseta blanca con una figura negra encapuchada con orejas y el logotipo FARS.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-mascara.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 19,
+   "left": 775.4,
+   "top": 1888.4,
+   "width": 249.7,
+   "alt": "Sudadera de camuflaje con cremallera y el logotipo FARS en rojo, vista frontal.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-dessuadora-camuflatge-davant.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 6,
+   "left": 2556.2,
+   "top": 613.9,
+   "width": 406.6,
+   "alt": "Tres figuras negras en movimiento, en tinta.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-figures-negres.png"
+  },
+  {
+   "pid": "fars",
+   "i": 24,
+   "left": 2299,
+   "top": 974.3,
+   "width": 250.8,
+   "alt": "Cuatro carteras de piel de colores con la estrella FARS grabada, sobre una plancha de corte verde.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-carteres-1.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 15,
+   "left": 37.4,
+   "top": 524.3,
+   "width": 235.5,
+   "alt": "Camiseta azul marino con tres figuras de colores, sobre una alfombra estampada.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-catifa-blava.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 20,
+   "left": 856.3,
+   "top": 1613.8,
+   "width": 242.1,
+   "alt": "La misma sudadera de camuflaje, vista por detrás, con una figura roja.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-dessuadora-camuflatge-darrera.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 13,
+   "left": 2933.5,
+   "top": 19.5,
+   "width": 238.3,
+   "alt": "Camiseta rosa con un rostro estampado en negro y el nombre FARS escrito a mano.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-rosa-2.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 8,
+   "left": 715.5,
+   "top": 602.6,
+   "width": 196.9,
+   "alt": "Camiseta blanca con el logotipo FARS y un bulldog.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-bulldog.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 16,
+   "left": 2413.5,
+   "top": 2001,
+   "width": 203.6,
+   "alt": "Camiseta roja con un círculo de estrellas alrededor del logotipo FARS.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-vermella.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 5,
+   "left": 28.7,
+   "top": 822.4,
+   "width": 264.3,
+   "alt": "Dibujo a tinta de un rostro esquemático dentro de un recuadro.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-cara.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 9,
+   "left": 11.7,
+   "top": 1615.1,
+   "width": 159.9,
+   "alt": "Camiseta blanca con tres figuras con cresta de colores.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-figures.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 23,
+   "left": 715,
+   "top": 9.1,
+   "width": 237.2,
+   "alt": "Cartera de piel roja con tachuelas metálicas y la estrella FARS en relieve.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-cartera-vermella.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 21,
+   "left": 2612.2,
+   "top": 70.2,
+   "width": 246,
+   "alt": "Tres figuras con cresta cogidas de la mano, en dibujo de tinta.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-figures-dibuix.png"
+  },
+  {
+   "pid": "fars",
+   "i": 4,
+   "left": 1741.3,
+   "top": 1688.7,
+   "width": 229.1,
+   "alt": "Un bulldog rojo con cuatro círculos que llevan las letras F, A, R y S.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-bulldog.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 2,
+   "left": 541.4,
+   "top": 1035.5,
+   "width": 161.1,
+   "alt": "La misma estrella en relieve, con aspecto brillante e hinchado.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-estrella-3d.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 1,
+   "left": 1669.1,
+   "top": 1378.1,
+   "width": 142.5,
+   "alt": "Estrella de ocho puntas con contorno negro, con unas letras en el centro.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-estrella.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 26,
+   "left": 1,
+   "top": 1903.8,
+   "width": 121.8,
+   "alt": "Un montón de carteras de piel de colores sobre una mesa de madera.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-carteres-munt.jpg"
+  }
+ ],
+ "art": [
+  {
+   "left": 2120.1,
+   "top": 1452.8,
+   "width": 626.3,
+   "orange": false,
+   "src": "http://127.0.0.1:50464/assets/stickers/fars-logo.png"
+  },
+  {
+   "left": 2716.9,
+   "top": 499.4,
+   "width": 700,
+   "orange": false,
+   "src": "http://127.0.0.1:50464/assets/stickers/fars-figures-dibuix.png"
+  },
+  {
+   "left": 1568.8,
+   "top": 2023,
+   "width": 362.7,
+   "orange": false,
+   "src": "http://127.0.0.1:50464/assets/stickers/fars-estrella-3d.jpg"
+  },
+  {
+   "left": 864.9,
+   "top": 858.2,
+   "width": 520,
+   "orange": false,
+   "src": "http://127.0.0.1:50464/assets/stickers/fars-cara.jpg"
+  },
+  {
+   "left": 610.9,
+   "top": 1415.1,
+   "width": 920,
+   "orange": true,
+   "src": "http://127.0.0.1:50464/assets/stickers/fars-arma-paraigua.jpg"
+  },
+  {
+   "left": 2170.2,
+   "top": 27.1,
+   "width": 414.5,
+   "orange": true,
+   "src": "http://127.0.0.1:50464/assets/stickers/fars-estrella.jpg"
+  },
+  {
+   "left": 730.3,
+   "top": 43.9,
+   "width": 820,
+   "orange": true,
+   "src": "http://127.0.0.1:50464/assets/stickers/fars-figures-negres.png"
+  }
+ ],
+ "tile": [
+  "3200px",
+  "2200px"
+ ],
+ "start": "translate3d(-360px, -1810px, 0px)",
+ "list": "\n      \n        \n          Instalación European Balloon Festival\n          Instalación de la pieza hinchable «Omplint el buit» en el festival European Balloon Festival, en colaboración con Iglusdevent.\n          Igualada, Barcelona, 2026\n        \n        \n          \n        \n      \n      \n        \n          Omplint el buit\n          Proyecto sobre la vida pasada en el barrio del Rec de Igualada. Serie de instalaciones hinchables.\n          Igualada, Barcelona, 2025\n        \n        \n          \n        \n      \n      \n        \n          Festival Rec.0\n          Diseño y producción de espacios para el festival Rec.0.\n          Igualada, Barcelona, 2026\n        \n        \n          \n        \n      \n      \n        \n          Encendido de las luces de Navidad de Igualada\n          Diseño y producción de escenografía para el encendido de las luces de Navidad de Igualada. Encargo del Ayuntamiento de Igualada.\n          Igualada, Barcelona, 2025\n        \n        \n          \n        \n      \n      \n        \n          FARS\n          Marca propia de complementos, entendida como un espacio de investigación, experimentación y creación personal donde explorar materiales, técnicas y conceptos al margen de los encargos profesionales.\n          Concepto de marca, 2024\n        \n        \n          \n        \n      ",
+ "listImgs": [
+  "Pieza hinchable translúcida y blanca en el interior de una gran estructura hinchable de tonos verdosos.",
+  "Cúpula hinchable blanca con la base naranja en una nave con ventanales; delante, dos pedestales de madera con un libro abierto.",
+  "Dos personas observan los pedestales de madera frente a la cúpula hinchable.",
+  "Los tubos hinchables blancos y translúcidos vistos de cerca, dentro de la estructura.",
+  "Pieza hinchable translúcida de tubos entrelazados dentro de una antigua sala con vigas de madera.",
+  "Un tubo hinchable gris sigue el curso del Rec entre muros de piedra y vegetación.",
+  "Un tubo hinchable blanco con un nudo se extiende sobre la hierba, con el barrio al fondo.",
+  "Un nudo hinchable iluminado de noche frente a un muro de piedra.",
+  "Escenografía de cajas de plástico azules apiladas, con sillas de madera, una columna naranja y una rosa.",
+  "Público sentado ante un concierto, con las cajas azules y las columnas de colores al fondo.",
+  "Una pequeña casa de madera cubierta de cajas azules, a modo de parada de autobús, con un autobús al fondo.",
+  "Una gran pieza blanca con forma de roca flota sobre la plaza, con una figura debajo y la gente alrededor.",
+  "La pieza iluminada cuelga sobre la avenida de árboles con luces, entre una multitud.",
+  "La pieza brilla sobre la gente, que levanta los móviles para fotografiarla.",
+  "La pieza flotando sobre la plaza de noche, con globos de colores entre el público.",
+  "Logotipo FARS: las letras F, A, R y S bordean una figura negra con cresta de espigas.",
+  "Estrella de ocho puntas con contorno negro, con unas letras en el centro.",
+  "La misma estrella en relieve, con aspecto brillante e hinchado.",
+  "Dibujo a línea de un fusil y un paraguas con estrellas que estallan.",
+  "Un bulldog rojo con cuatro círculos que llevan las letras F, A, R y S.",
+  "Dibujo a tinta de un rostro esquemático dentro de un recuadro.",
+  "Tres figuras negras en movimiento, en tinta.",
+  "Tres piezas de color: una pastilla azul, una estrella roja y una figurita naranja.",
+  "Camiseta blanca con el logotipo FARS y un bulldog.",
+  "Camiseta blanca con tres figuras con cresta de colores.",
+  "Camiseta blanca con tres figuras y el logotipo FARS en letras cromadas.",
+  "Camiseta blanca con una figura negra encapuchada con orejas y el logotipo FARS.",
+  "Camiseta rosa con un rostro en relieve y el nombre FARS escrito a mano.",
+  "Camiseta rosa con un rostro estampado en negro y el nombre FARS escrito a mano.",
+  "Camiseta blanca con tres figuras de colores, sobre una alfombra estampada.",
+  "Camiseta azul marino con tres figuras de colores, sobre una alfombra estampada.",
+  "Camiseta roja con un círculo de estrellas alrededor del logotipo FARS.",
+  "Camiseta naranja con el logotipo FARS dibujado con líneas rojas.",
+  "Sudadera negra con cremallera y una figura encapuchada en blanco, con el logotipo FARS.",
+  "Sudadera de camuflaje con cremallera y el logotipo FARS en rojo, vista frontal.",
+  "La misma sudadera de camuflaje, vista por detrás, con una figura roja.",
+  "Tres figuras con cresta cogidas de la mano, en dibujo de tinta.",
+  "El logotipo FARS en blanco sobre una fotografía nocturna de un paseo con palmeras.",
+  "Cartera de piel roja con tachuelas metálicas y la estrella FARS en relieve.",
+  "Cuatro carteras de piel de colores con la estrella FARS grabada, sobre una plancha de corte verde.",
+  "Carteras de piel azules, grises y naranjas con figuras y letras grabadas.",
+  "Un montón de carteras de piel de colores sobre una mesa de madera."
+ ],
+ "about": "\n      Cerrar\n      \n        Gil Farrés Hernàndez\n        Igualada, Barcelona\n        Graduado en 2025 en Artes y Diseño en la Escola Massana, soy una persona creativa, curiosa y con una mirada abierta hacia las nuevas tendencias y formas de expresión. Me interesa investigar e innovar desde la actualidad, teniendo siempre presentes las tendencias artísticas y culturales como punto de partida para desarrollar nuevas ideas y proyectos.Mi experiencia en ámbitos tan diversos como el trabajo analógico, artesanal y digital me ha permitido adquirir una mirada transversal y explorar distintas maneras de entender y materializar la creatividad. Esta combinación de técnicas y perspectivas me permite adaptarme a distintos procesos de trabajo y encontrar nuevas formas de resolver y desarrollar proyectos.He participado en proyectos artísticos, culturales y de producción, como el proyecto propio «Omplint el buit», actualmente en marcha y expuesto en el marco del Balloon Festival, así como en tareas de ayudante de dirección creativa y producción en el festival Rec.0 de Igualada. También he trabajado en el diseño y la producción de escenografías para distintos proyectos, explorando la relación entre espacio, materiales y narrativa visual.Actualmente busco seguir creciendo profesionalmente y ampliar mis conocimientos, descubriendo nuevos campos, técnicas y formas de trabajo que me permitan seguir desarrollando proyectos con una mirada creativa, contemporánea y experimental.\n        Formación\n          2025Grado universitario en Artes y Diseño, Escola Massana, Barcelona2020Bachillerato artístico, IES Joan Mercader, Igualada\n        Experiencia\n          2024Producción de complementos para marca propia (@gfars_)2024Diseño y producción de escenografía para el espectáculo «Hamlet», de Albert Pla y Peyu2025Presentación del proyecto «Omplint el buit» (instalación)2025Diseño y producción de escenografía para el encendido de las luces de Navidad de Igualada, para el Ayuntamiento de Igualada2026Ayudante de dirección creativa y producción en el festival Rec.02026Instalación «Omplint el buit» en el European Balloon Festival, en colaboración con Iglusdevent\n        gilfarres@gmail.com\n          @gfars_\n      ",
+ "aboutAlt": "Retrato de Gil Farrés.",
+ "mail": "mailto:gilfarres@gmail.com",
+ "problems": []
+}

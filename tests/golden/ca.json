@@ -1,0 +1,539 @@
+{
+ "html": {
+  "lang": "ca",
+  "title": "Gil Farrés · Taller"
+ },
+ "filters": [
+  "Tot",
+  "Instal·lacions",
+  "Escenografia",
+  "FARS"
+ ],
+ "pieces": [
+  {
+   "pid": "rec0",
+   "i": 0,
+   "left": 2362.7,
+   "top": 1343.3,
+   "width": 419.4,
+   "alt": "Escenografia de caixes de plàstic blaves apilades, amb cadires de fusta, una columna taronja i una de rosa.",
+   "cap": "Festival Rec.0, 2026",
+   "src": "http://127.0.0.1:50464/assets/img/rec0-1.jpg"
+  },
+  {
+   "pid": "encesa",
+   "i": 0,
+   "left": 1034.2,
+   "top": 46.8,
+   "width": 511.7,
+   "alt": "Una gran peça blanca amb forma de roca flota sobre la plaça, amb una figura a sota i la gent al voltant.",
+   "cap": "Encesa de llums de Nadal, 2025",
+   "src": "http://127.0.0.1:50464/assets/img/encesa-1.jpg"
+  },
+  {
+   "pid": "buit",
+   "i": 0,
+   "left": 206.2,
+   "top": 1563.4,
+   "width": 512.4,
+   "alt": "Peça inflable translúcida de tubs entrellaçats dins d’una antiga sala amb bigues de fusta.",
+   "cap": "Omplint el buit, 2025",
+   "src": "http://127.0.0.1:50464/assets/img/buit-1.jpg"
+  },
+  {
+   "pid": "encesa",
+   "i": 2,
+   "left": 1344.9,
+   "top": 974.3,
+   "width": 495.4,
+   "alt": "La peça brilla sobre la gent, que aixeca els mòbils per fotografiar-la.",
+   "cap": "Encesa de llums de Nadal, 2025",
+   "src": "http://127.0.0.1:50464/assets/img/encesa-3.jpg"
+  },
+  {
+   "pid": "balloon",
+   "i": 2,
+   "left": 733,
+   "top": 940.7,
+   "width": 489.6,
+   "alt": "Dues persones observen els pedestals de fusta davant la cúpula inflable.",
+   "cap": "European Balloon Festival, 2026",
+   "src": "http://127.0.0.1:50464/assets/img/balloon-3.jpg"
+  },
+  {
+   "pid": "balloon",
+   "i": 3,
+   "left": 1991.3,
+   "top": 166.7,
+   "width": 487.9,
+   "alt": "Els tubs inflables blancs i translúcids vistos de prop, dins l’estructura.",
+   "cap": "European Balloon Festival, 2026",
+   "src": "http://127.0.0.1:50464/assets/img/balloon-4.jpg"
+  },
+  {
+   "pid": "buit",
+   "i": 1,
+   "left": 2674.6,
+   "top": 804.1,
+   "width": 483,
+   "alt": "Un tub inflable gris segueix el curs del Rec entre murs de pedra i vegetació.",
+   "cap": "Omplint el buit, 2025",
+   "src": "http://127.0.0.1:50464/assets/img/buit-2.jpg"
+  },
+  {
+   "pid": "buit",
+   "i": 3,
+   "left": 1139.9,
+   "top": 1426.5,
+   "width": 482.3,
+   "alt": "Un nus inflable il·luminat de nit davant d’un mur de pedra.",
+   "cap": "Omplint el buit, 2025",
+   "src": "http://127.0.0.1:50464/assets/img/buit-4.jpg"
+  },
+  {
+   "pid": "balloon",
+   "i": 1,
+   "left": 435.3,
+   "top": 222.8,
+   "width": 482.2,
+   "alt": "Cúpula inflable blanca amb la base taronja en una nau amb finestrals; al davant, dos pedestals de fusta amb un llibre obert.",
+   "cap": "European Balloon Festival, 2026",
+   "src": "http://127.0.0.1:50464/assets/img/balloon-2.jpg"
+  },
+  {
+   "pid": "balloon",
+   "i": 0,
+   "left": 1769.9,
+   "top": 1871.4,
+   "width": 480.5,
+   "alt": "Peça inflable translúcida i blanca a l’interior d’una gran estructura inflable de tons verdosos.",
+   "cap": "European Balloon Festival, 2026",
+   "src": "http://127.0.0.1:50464/assets/img/balloon-1.jpg"
+  },
+  {
+   "pid": "encesa",
+   "i": 3,
+   "left": 1941.4,
+   "top": 596.4,
+   "width": 496.5,
+   "alt": "La peça flotant sobre la plaça de nit, amb globus de colors entre el públic.",
+   "cap": "Encesa de llums de Nadal, 2025",
+   "src": "http://127.0.0.1:50464/assets/img/encesa-4.jpg"
+  },
+  {
+   "pid": "rec0",
+   "i": 1,
+   "left": 1260.7,
+   "top": 510,
+   "width": 474.7,
+   "alt": "Públic assegut davant d’un concert, amb les caixes blaves i les columnes de colors al fons.",
+   "cap": "Festival Rec.0, 2026",
+   "src": "http://127.0.0.1:50464/assets/img/rec0-2.jpg"
+  },
+  {
+   "pid": "rec0",
+   "i": 2,
+   "left": 23,
+   "top": 1066.4,
+   "width": 477.5,
+   "alt": "Una petita casa de fusta coberta de caixes blaves, a mode de parada d’autobús, amb un autobús al fons.",
+   "cap": "Festival Rec.0, 2026",
+   "src": "http://127.0.0.1:50464/assets/img/rec0-3.jpg"
+  },
+  {
+   "pid": "encesa",
+   "i": 1,
+   "left": 2681.1,
+   "top": 265.2,
+   "width": 471.9,
+   "alt": "La peça il·luminada penja sobre l’avinguda d’arbres amb llums, entre una multitud.",
+   "cap": "Encesa de llums de Nadal, 2025",
+   "src": "http://127.0.0.1:50464/assets/img/encesa-2.jpg"
+  },
+  {
+   "pid": "buit",
+   "i": 2,
+   "left": 1186.4,
+   "top": 1809.3,
+   "width": 439.9,
+   "alt": "Un tub inflable blanc amb un nus s’estén sobre l’herba, amb el barri al fons.",
+   "cap": "Omplint el buit, 2025",
+   "src": "http://127.0.0.1:50464/assets/img/buit-3.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 0,
+   "left": 128.7,
+   "top": 57,
+   "width": 273.3,
+   "alt": "Logotip FARS: les lletres F, A, R i S voregen una figura negra amb cresta d’espigues.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-logo.png"
+  },
+  {
+   "pid": "fars",
+   "i": 7,
+   "left": 1861.1,
+   "top": 1427.4,
+   "width": 446.9,
+   "alt": "Tres peces de color: una pastilla blava, una estrella vermella i una figureta taronja.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-objectes.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 18,
+   "left": 1980.4,
+   "top": 1006.4,
+   "width": 254.4,
+   "alt": "Dessuadora negra amb cremallera i una figura encaputxada en blanc, amb el logotip FARS.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-dessuadora-negra.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 17,
+   "left": 2828,
+   "top": 1259.4,
+   "width": 272.4,
+   "alt": "Samarreta taronja amb el logotip FARS dibuixat amb línies vermelles.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-taronja.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 12,
+   "left": 340.9,
+   "top": 640.2,
+   "width": 273.8,
+   "alt": "Samarreta rosa amb un rostre en relleu i el nom FARS escrit a mà.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-rosa-1.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 14,
+   "left": 959.3,
+   "top": 444.2,
+   "width": 253.8,
+   "alt": "Samarreta blanca amb tres figures de colors, sobre una catifa estampada.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-catifa-blanca.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 3,
+   "left": 182.6,
+   "top": 1977.6,
+   "width": 429.6,
+   "alt": "Dibuix a línia d’un fusell i un paraigua amb estrelles que esclaten.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-arma-paraigua.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 25,
+   "left": 776.4,
+   "top": 1313.6,
+   "width": 277.7,
+   "alt": "Carteres de pell blaves, grises i taronges amb figures i lletres gravades.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-carteres-2.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 22,
+   "left": 2670.3,
+   "top": 2002.3,
+   "width": 425.5,
+   "alt": "El logotip FARS en blanc sobre una fotografia nocturna d’un passeig amb palmeres.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-banner.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 10,
+   "left": 1654.8,
+   "top": 86.2,
+   "width": 230.1,
+   "alt": "Samarreta blanca amb tres figures i el logotip FARS en lletres cromades.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-lletres.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 11,
+   "left": 2929.7,
+   "top": 1614.4,
+   "width": 223.6,
+   "alt": "Samarreta blanca amb una figura negra encaputxada amb orelles i el logotip FARS.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-mascara.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 19,
+   "left": 775.4,
+   "top": 1888.4,
+   "width": 249.7,
+   "alt": "Dessuadora de camuflatge amb cremallera i el logotip FARS en vermell, vista davantera.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-dessuadora-camuflatge-davant.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 6,
+   "left": 2556.2,
+   "top": 613.9,
+   "width": 406.6,
+   "alt": "Tres figures negres en moviment, en tinta.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-figures-negres.png"
+  },
+  {
+   "pid": "fars",
+   "i": 24,
+   "left": 2299,
+   "top": 974.3,
+   "width": 250.8,
+   "alt": "Quatre carteres de pell de colors amb l’estrella FARS gravada, sobre una planxa de tall verda.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-carteres-1.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 15,
+   "left": 37.4,
+   "top": 524.3,
+   "width": 235.5,
+   "alt": "Samarreta blau marí amb tres figures de colors, sobre una catifa estampada.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-catifa-blava.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 20,
+   "left": 856.3,
+   "top": 1613.8,
+   "width": 242.1,
+   "alt": "La mateixa dessuadora de camuflatge, vista per darrere, amb una figura vermella.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-dessuadora-camuflatge-darrera.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 13,
+   "left": 2933.5,
+   "top": 19.5,
+   "width": 238.3,
+   "alt": "Samarreta rosa amb un rostre estampat en negre i el nom FARS escrit a mà.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-rosa-2.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 8,
+   "left": 715.5,
+   "top": 602.6,
+   "width": 196.9,
+   "alt": "Samarreta blanca amb el logotip FARS i un bulldog.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-bulldog.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 16,
+   "left": 2413.5,
+   "top": 2001,
+   "width": 203.6,
+   "alt": "Samarreta vermella amb un cercle d’estrelles al voltant del logotip FARS.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-vermella.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 5,
+   "left": 28.7,
+   "top": 822.4,
+   "width": 264.3,
+   "alt": "Dibuix a tinta d’un rostre esquemàtic dins d’un requadre.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-cara.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 9,
+   "left": 11.7,
+   "top": 1615.1,
+   "width": 159.9,
+   "alt": "Samarreta blanca amb tres figures amb cresta de colors.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-samarreta-figures.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 23,
+   "left": 715,
+   "top": 9.1,
+   "width": 237.2,
+   "alt": "Cartera de pell vermella amb tatxes metàl·liques i l’estrella FARS en relleu.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-cartera-vermella.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 21,
+   "left": 2612.2,
+   "top": 70.2,
+   "width": 246,
+   "alt": "Tres figures amb cresta agafades de la mà, en dibuix de tinta.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-figures-dibuix.png"
+  },
+  {
+   "pid": "fars",
+   "i": 4,
+   "left": 1741.3,
+   "top": 1688.7,
+   "width": 229.1,
+   "alt": "Un bulldog vermell amb quatre cercles que porten les lletres F, A, R i S.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-bulldog.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 2,
+   "left": 541.4,
+   "top": 1035.5,
+   "width": 161.1,
+   "alt": "La mateixa estrella en relleu, amb aspecte brillant i inflat.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-estrella-3d.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 1,
+   "left": 1669.1,
+   "top": 1378.1,
+   "width": 142.5,
+   "alt": "Estrella de vuit puntes amb contorn negre, amb unes lletres al centre.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-estrella.jpg"
+  },
+  {
+   "pid": "fars",
+   "i": 26,
+   "left": 1,
+   "top": 1903.8,
+   "width": 121.8,
+   "alt": "Un munt de carteres de pell de colors sobre una taula de fusta.",
+   "cap": "FARS, 2024",
+   "src": "http://127.0.0.1:50464/assets/img/fars-carteres-munt.jpg"
+  }
+ ],
+ "art": [
+  {
+   "left": 2120.1,
+   "top": 1452.8,
+   "width": 626.3,
+   "orange": false,
+   "src": "http://127.0.0.1:50464/assets/stickers/fars-logo.png"
+  },
+  {
+   "left": 2716.9,
+   "top": 499.4,
+   "width": 700,
+   "orange": false,
+   "src": "http://127.0.0.1:50464/assets/stickers/fars-figures-dibuix.png"
+  },
+  {
+   "left": 1568.8,
+   "top": 2023,
+   "width": 362.7,
+   "orange": false,
+   "src": "http://127.0.0.1:50464/assets/stickers/fars-estrella-3d.jpg"
+  },
+  {
+   "left": 864.9,
+   "top": 858.2,
+   "width": 520,
+   "orange": false,
+   "src": "http://127.0.0.1:50464/assets/stickers/fars-cara.jpg"
+  },
+  {
+   "left": 610.9,
+   "top": 1415.1,
+   "width": 920,
+   "orange": true,
+   "src": "http://127.0.0.1:50464/assets/stickers/fars-arma-paraigua.jpg"
+  },
+  {
+   "left": 2170.2,
+   "top": 27.1,
+   "width": 414.5,
+   "orange": true,
+   "src": "http://127.0.0.1:50464/assets/stickers/fars-estrella.jpg"
+  },
+  {
+   "left": 730.3,
+   "top": 43.9,
+   "width": 820,
+   "orange": true,
+   "src": "http://127.0.0.1:50464/assets/stickers/fars-figures-negres.png"
+  }
+ ],
+ "tile": [
+  "3200px",
+  "2200px"
+ ],
+ "start": "translate3d(-360px, -1810px, 0px)",
+ "list": "\n      \n        \n          Instal·lació European Balloon Festival\n          Instal·lació de la peça inflable «Omplint el buit» al festival European Balloon Festival, en col·laboració amb Iglusdevent.\n          Igualada, Barcelona, 2026\n        \n        \n          \n        \n      \n      \n        \n          Omplint el buit\n          Projecte sobre la vida passada al barri del Rec d’Igualada. Sèrie d’instal·lacions inflables.\n          Igualada, Barcelona, 2025\n        \n        \n          \n        \n      \n      \n        \n          Festival Rec.0\n          Disseny i producció d’espais per al festival Rec.0.\n          Igualada, Barcelona, 2026\n        \n        \n          \n        \n      \n      \n        \n          Encesa de llums de Nadal d’Igualada\n          Disseny i producció d’escenografia per a l’encesa de llums de Nadal d’Igualada. Encarregat per l’Ajuntament d’Igualada.\n          Igualada, Barcelona, 2025\n        \n        \n          \n        \n      \n      \n        \n          FARS\n          Marca pròpia de complements, entesa com un espai d’investigació, experimentació i creació personal on explorar materials, tècniques i conceptes al marge dels encàrrecs professionals.\n          Concepte de marca, 2024\n        \n        \n          \n        \n      ",
+ "listImgs": [
+  "Peça inflable translúcida i blanca a l’interior d’una gran estructura inflable de tons verdosos.",
+  "Cúpula inflable blanca amb la base taronja en una nau amb finestrals; al davant, dos pedestals de fusta amb un llibre obert.",
+  "Dues persones observen els pedestals de fusta davant la cúpula inflable.",
+  "Els tubs inflables blancs i translúcids vistos de prop, dins l’estructura.",
+  "Peça inflable translúcida de tubs entrellaçats dins d’una antiga sala amb bigues de fusta.",
+  "Un tub inflable gris segueix el curs del Rec entre murs de pedra i vegetació.",
+  "Un tub inflable blanc amb un nus s’estén sobre l’herba, amb el barri al fons.",
+  "Un nus inflable il·luminat de nit davant d’un mur de pedra.",
+  "Escenografia de caixes de plàstic blaves apilades, amb cadires de fusta, una columna taronja i una de rosa.",
+  "Públic assegut davant d’un concert, amb les caixes blaves i les columnes de colors al fons.",
+  "Una petita casa de fusta coberta de caixes blaves, a mode de parada d’autobús, amb un autobús al fons.",
+  "Una gran peça blanca amb forma de roca flota sobre la plaça, amb una figura a sota i la gent al voltant.",
+  "La peça il·luminada penja sobre l’avinguda d’arbres amb llums, entre una multitud.",
+  "La peça brilla sobre la gent, que aixeca els mòbils per fotografiar-la.",
+  "La peça flotant sobre la plaça de nit, amb globus de colors entre el públic.",
+  "Logotip FARS: les lletres F, A, R i S voregen una figura negra amb cresta d’espigues.",
+  "Estrella de vuit puntes amb contorn negre, amb unes lletres al centre.",
+  "La mateixa estrella en relleu, amb aspecte brillant i inflat.",
+  "Dibuix a línia d’un fusell i un paraigua amb estrelles que esclaten.",
+  "Un bulldog vermell amb quatre cercles que porten les lletres F, A, R i S.",
+  "Dibuix a tinta d’un rostre esquemàtic dins d’un requadre.",
+  "Tres figures negres en moviment, en tinta.",
+  "Tres peces de color: una pastilla blava, una estrella vermella i una figureta taronja.",
+  "Samarreta blanca amb el logotip FARS i un bulldog.",
+  "Samarreta blanca amb tres figures amb cresta de colors.",
+  "Samarreta blanca amb tres figures i el logotip FARS en lletres cromades.",
+  "Samarreta blanca amb una figura negra encaputxada amb orelles i el logotip FARS.",
+  "Samarreta rosa amb un rostre en relleu i el nom FARS escrit a mà.",
+  "Samarreta rosa amb un rostre estampat en negre i el nom FARS escrit a mà.",
+  "Samarreta blanca amb tres figures de colors, sobre una catifa estampada.",
+  "Samarreta blau marí amb tres figures de colors, sobre una catifa estampada.",
+  "Samarreta vermella amb un cercle d’estrelles al voltant del logotip FARS.",
+  "Samarreta taronja amb el logotip FARS dibuixat amb línies vermelles.",
+  "Dessuadora negra amb cremallera i una figura encaputxada en blanc, amb el logotip FARS.",
+  "Dessuadora de camuflatge amb cremallera i el logotip FARS en vermell, vista davantera.",
+  "La mateixa dessuadora de camuflatge, vista per darrere, amb una figura vermella.",
+  "Tres figures amb cresta agafades de la mà, en dibuix de tinta.",
+  "El logotip FARS en blanc sobre una fotografia nocturna d’un passeig amb palmeres.",
+  "Cartera de pell vermella amb tatxes metàl·liques i l’estrella FARS en relleu.",
+  "Quatre carteres de pell de colors amb l’estrella FARS gravada, sobre una planxa de tall verda.",
+  "Carteres de pell blaves, grises i taronges amb figures i lletres gravades.",
+  "Un munt de carteres de pell de colors sobre una taula de fusta."
+ ],
+ "about": "\n      Tanca\n      \n        Gil Farrés Hernàndez\n        Igualada, Barcelona\n        Graduat el 2025 en Arts i Disseny a l’Escola Massana, soc una persona creativa, curiosa i amb una mirada oberta cap a les noves tendències i formes d’expressió. M’interessa investigar i innovar des de l’actualitat, tenint sempre presents les tendències artístiques i culturals com a punt de partida per desenvolupar noves idees i projectes.La meva experiència en àmbits tan diversos com el treball analògic, artesanal i digital m’ha permès adquirir una mirada transversal i explorar diferents maneres d’entendre i materialitzar la creativitat. Aquesta combinació de tècniques i perspectives em permet adaptar-me a diferents processos de treball i trobar noves formes de resoldre i desenvolupar projectes.He participat en projectes artístics, culturals i de producció, com el projecte propi «Omplint el buit», actualment viu i exposat en el marc del Balloon Festival, així com en tasques d’ajudant de direcció creativa i producció al festival Rec.0 d’Igualada. També he treballat en el disseny i la producció d’escenografies per a diferents projectes, explorant la relació entre espai, materials i narrativa visual.Actualment busco continuar creixent professionalment i ampliar els meus coneixements, descobrint nous camps, tècniques i formes de treball que em permetin seguir desenvolupant projectes amb una mirada creativa, contemporània i experimental.\n        Formació\n          2025Grau universitari en Arts i Disseny, Escola Massana, Barcelona2020Batxillerat artístic, IES Joan Mercader, Igualada\n        Experiència\n          2024Producció de complements per a marca pròpia (@gfars_)2024Disseny i producció d’escenografia per a l’espectacle «Hamlet», d’Albert Pla i Peyu2025Presentació del projecte «Omplint el buit» (instal·lació)2025Disseny i producció d’escenografia per a l’encesa de llums de Nadal d’Igualada, per a l’Ajuntament d’Igualada2026Ajudant de direcció creativa i producció al festival Rec.02026Instal·lació «Omplint el buit» a l’European Balloon Festival, en col·laboració amb Iglusdevent\n        gilfarres@gmail.com\n          @gfars_\n      ",
+ "aboutAlt": "Retrat de Gil Farrés.",
+ "mail": "mailto:gilfarres@gmail.com",
+ "problems": []
+}

@@ -6,7 +6,7 @@
 
 - **Qué:** una página web pequeña donde Gil edita «Sobre mí», crea y edita proyectos y fotos, y elige las fotos del tablero hasta el tope (hoy 42), sin pasar por Marc.
 - **Cómo, en una frase:** una página estática (`/admin/`) y una función del mismo sitio que valida los cambios y los publica como **un solo commit** en GitHub. El login lo hace Cloudflare Access (ninguna línea de autenticación propia) y las fotos se reducen en el navegador (ninguna librería de imágenes).
-- **Condición de orden:** se construye **después** de migrar a Cloudflare, porque panel, API y login deben compartir origen (§4).
+- **Condición de orden (decidida el 10 de noviembre de 2026):** se construye y se prueba **todo en local** (`localhost` cumple el mismo origen). Solo cuando funcione en local se migra a Cloudflare, plan gratuito, y se verifica allí lo que en local no se puede probar (§4).
 - **No se construye todavía:** primero tiene que cumplirse el disparador del §1.
 
 ## 1. ¿Hace falta? (`/ponytail`, peldaño 1)
@@ -57,12 +57,18 @@ Orden de la escalera de `/ponytail`: ¿hace falta?, ¿ya existe en el repo?, ¿l
 
 En el código, cada simplificación con un techo conocido lleva un comentario `ponytail:` con ese techo y el camino de mejora.
 
-## 4. Dependencia de hosting: el panel se construye tras migrar
+## 4. Hosting: primero en local, después Cloudflare (plan gratuito)
 
-El panel, la API y el login deben estar en el **mismo origen**. Con el panel en GitHub Pages y la función en otro dominio, la cookie de Access sería de terceros y los navegadores las bloquean cada vez más (**hipótesis sin verificar**). Por eso:
+El panel, la API y el login deben estar en el **mismo origen**. Con el panel en GitHub Pages y la función en otro dominio, la cookie de Access sería de terceros y los navegadores las bloquean cada vez más (**hipótesis sin verificar**). Decisión de Marc (10 de noviembre de 2026):
 
-1. **Primero se migra a Cloudflare** (ver ACUERDOS.md §7). Según blogs, Cloudflare recomienda hoy *Workers con Static Assets* para proyectos nuevos, y Pages sigue funcionando; **hay que confirmarlo en su documentación oficial** al migrar.
-2. **Después se monta el panel** en ese mismo sitio.
+1. **Se construye y se prueba todo en local**, con el mismo runtime que Cloudflare (`wrangler`, que emula la función y sirve `docs/` en un solo origen). Según blogs, Cloudflare recomienda hoy *Workers con Static Assets* para proyectos nuevos y Pages sigue funcionando; **hay que confirmarlo en su documentación oficial** antes de elegir la forma de la función.
+2. **Después se migra a Cloudflare** (ver ACUERDOS.md §7) y se verifica en el sitio real lo que en local no existe: Access y su JWT, y los límites del plan gratuito.
+
+**Diseño para poder probar en local sin tocar producción:**
+
+- **Login:** en local no hay Access. La función se salta la validación del JWT solo si existe `DEV_AUTH_BYPASS=1` **y** la petición viene de `localhost`. Esa variable vive en `.dev.vars` (fuera del repo), nunca en la configuración de producción. Se prueba que sin ella la función rechaza.
+- **Publicar:** la función lee `GITHUB_REPO` y `GITHUB_BRANCH` de variables. En local apuntan a un **repositorio o rama de pruebas desechable**, nunca a `main`. Sin capa de abstracción: es la misma ruta de código que en producción.
+- **Lo que queda sin verificar hasta migrar:** el JWT real de Access, que Access se pueda acotar a `/admin` y `/api`, el cierre del acceso directo por `workers.dev`, y los límites de subpeticiones del plan gratuito.
 
 **Vercel complica esto:** no tiene un equivalente gratuito de Access, así que habría que escribir un login propio (enlace mágico por correo, por ejemplo). Es más código y más superficie de seguridad. Es un punto más a favor de Cloudflare, además de que el plan gratuito de Vercel es solo para uso no comercial.
 
@@ -91,16 +97,16 @@ Cada fase es útil por sí sola y tiene un criterio de «hecha» y una compuerta
 
 **Fase 0: prerrequisitos (sin panel)**
 
-- **Versionar la batería de pruebas.** Hoy vive fuera del repo, en una carpeta temporal. Se llevaría a `tests/`: la foto fija del tablero (la que prueba que no cambia nada), los escenarios del tablero y el tope, los idiomas y el scroll, y la redirección. Única dependencia de desarrollo: `playwright-core`, que usa el Edge o Chrome ya instalado. Sin `package.json` de producción.
-- **Extraer la validación** a una función pura (sin `fs`) y dejar la línea de comandos como un envoltorio fino.
-- **Migrar el hosting** (§4): decisión de Marc.
-- *Hecha cuando:* un solo comando pasa todas las pruebas en local y contra la web publicada.
+- ✅ **Versionar la batería de pruebas** (hecho el 10 de noviembre de 2026). Vive en `tests/`: la foto fija del tablero (la que prueba que no cambia nada), los escenarios del tablero y el tope, los idiomas y el scroll, la redirección y el validador. Única dependencia de desarrollo: `playwright-core`, que usa el Edge o Chrome ya instalado. El `package.json` está dentro de `tests/`, no en la raíz. Ver `tests/README.md`.
+- ✅ **Extraer la validación** a una función pura (hecho): `docs/assets/js/validate.mjs` (sin `fs`, `path` ni `Buffer`; vive en `docs/` porque el panel la importará desde el navegador). `tools/validate-content.mjs` quedó como envoltorio que lee el disco. La salida es idéntica byte a byte a la anterior.
+- **Montar el entorno local** (§4): `wrangler` como herramienta de desarrollo (se ejecuta con `npx`, sin dependencia de producción) sirviendo `docs/` y la función en un solo origen.
+- *Hecha cuando:* un solo comando pasa todas las pruebas en local.
 
-**Fase 1: spike de una sesión, sin interfaz**
+**Fase 1: spike de una sesión, sin interfaz, en local**
 
-- Una función que lee y escribe **un cambio trivial** (por ejemplo `portfolioYear`) como commit, detrás de Access.
-- *Hecha cuando:* alguien entra con el código al correo, cambia un campo, se publica; el JWT se valida; y se prueba que **sin sesión se rechaza**.
-- **Si falla** (por ejemplo, Access no se deja acotar a esas rutas): se replantea con la alternativa del CMS (§1).
+- Una función que lee y escribe **un cambio trivial** (por ejemplo `portfolioYear`) como commit en el repositorio o rama **de pruebas**.
+- *Hecha cuando:* el cambio llega como commit; el conflicto de SHA devuelve 409; y **sin `DEV_AUTH_BYPASS` se rechaza**.
+- Lo de Access (JWT real, acotado a `/admin` y `/api`) no se puede probar aquí: es la fase 4. **Si allí falla**, se replantea con la alternativa del CMS (§1).
 
 **Fase 2: panel v1, una página con tres secciones**
 
@@ -118,7 +124,13 @@ Cada fase es útil por sí sola y tiene un criterio de «hecha» y una compuerta
 - Recordatorio de la caducidad del token de GitHub.
 - Una guía de una página para Gil, en catalán.
 
-**Fase 4: solo lo que se pida** (la columna «Omitido» del §3).
+**Fase 4: migrar a Cloudflare y activar Access**
+
+- Migrar el sitio (ACUERDOS.md §7), configurar Access sobre `/admin` y `/api`, cerrar el acceso directo por `workers.dev` o `pages.dev`, y poner secretos y variables de producción (sin `DEV_AUTH_BYPASS`).
+- *Hecha cuando:* alguien entra con el código al correo, cambia un campo y se publica; el JWT se valida; **sin sesión se rechaza**; y se repiten los guardados de 20 y 40 fotos contra los límites reales (§9).
+- Si Access no se deja acotar a esas rutas, se replantea con la alternativa del CMS (§1).
+
+**Fase 5: solo lo que se pida** (la columna «Omitido» del §3).
 
 ## 7. Compuerta `/clean`, adaptada a este repo
 
@@ -149,7 +161,7 @@ Aunque todo lo demás se recorte: la validación en el servidor, la autenticaci�
 
 | Qué | Cómo se comprueba | Verificado |
 |---|---|---|
-| Access acotado a `/admin` y `/api` en el mismo dominio, y acceso directo por `workers.dev` o `pages.dev` cerrado | Spike de la fase 1 | No |
+| Access acotado a `/admin` y `/api` en el mismo dominio, y acceso directo por `workers.dev` o `pages.dev` cerrado | Fase 4 (solo se puede probar tras migrar) | No |
 | Número de subpeticiones por invocación en el plan gratuito, frente a las fotos de un guardado (cada foto es una llamada a GitHub) | Mirar los límites oficiales y probar con 20 y con 40 fotos; si no cabe, guardar por lotes | No |
 | Permisos exactos del token de GitHub (acceso a un solo repo, escritura de contenido) y su caducidad | Documentación de GitHub y prueba | No |
 | Fotos de móvil en HEIC: el navegador puede no decodificarlas | Probar con el móvil de Gil | No |
@@ -160,7 +172,7 @@ Aunque todo lo demás se recorte: la validación en el servidor, la autenticaci�
 ## 10. Decisiones pendientes
 
 - ¿Se cumple ya el disparador del §1? ¿Cuántas veces al mes querrá editar Gil?
-- **Hosting:** Cloudflare (recomendado para esto) o Vercel, revisando los términos de uso comercial.
+- ~~**Hosting:**~~ **Decidido (10 de noviembre de 2026):** todo en local primero; después Cloudflare, plan gratuito. Queda por confirmar en sus términos oficiales el uso comercial y los repositorios privados.
 - ¿El panel solo en catalán? ¿Prefiere Gil otro idioma?
 - ¿Escribirá Gil el castellano y el inglés, o solo el catalán y los revisamos nosotros?
 - ¿Se borran Paper y Sala antes de empezar?
