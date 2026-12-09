@@ -50,7 +50,7 @@ Las otras dos propuestas siguen en el repositorio, pero **quedan «mudas»**: na
 - **El castellano y el inglés los ha traducido Claude. Gil debe revisarlos**, sobre todo la biografía. Detalles que conviene que mire:
   - «Taulell» se traduce como **Tablero** y **Board**.
   - «Escenografia» se traduce como **Set design** en inglés.
-  - El título y la descripción de la página (los que ve Google) están en los tres idiomas: «Artist, installations and set design» en inglés. Empiezan por «Artista» a propósito: «instal·lacions» a secas puede sonar a ingeniería. Conviene que Gil los revise.
+  - El título y la descripción de la página (los que ve Google) están en los tres idiomas: «Artist and set designer» en inglés. El título es solo «Artista i escenògraf» (sin «instal·lacions», que a secas puede sonar a ingeniería); la descripción es la que dice «instal·lacions artístiques». Conviene que Gil los revise.
   - La biografía en castellano va en masculino («Graduado»), porque su original dice «Graduat».
   - Los títulos de las obras («Omplint el buit», Rec.0, FARS) se dejan en el original.
 - **Qué idioma sale al entrar:** el `?lang=` de la dirección (útil para enviar un enlace en un idioma concreto), si no la última elección guardada en ese navegador, si no el idioma del navegador cuando es cat, es o en, y si no, inglés.
@@ -182,7 +182,7 @@ docs/                   lo que se publica
   assets/
     css/                base.css, viewer.css, taller.css
     js/                 data.js, i18n.js, taller.js, viewer.js, validate.mjs (reglas de validación), works.js (solo Paper y Sala)
-    og.jpg              tarjeta al compartir el enlace (1200×630)
+    og.jpg              imagen al compartir el enlace (cuadrada, 400×400)
     img/                fotos de proyectos y retrato
     stickers/           dibujos del fondo (fijos)
     fonts/              Jost (autoalojada)

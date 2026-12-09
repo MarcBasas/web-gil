@@ -36,8 +36,8 @@ Antes de publicar: `node tools/validate-content.mjs` y `node tests/run.cjs`.
 
 - `docs/index.html`: título y descripción (en catalán; `i18n.js` los cambia según el idioma), `canonical`, `robots` (indexable, `max-image-preview:large`), tarjeta Open Graph/Twitter y datos estructurados JSON-LD (`WebSite` y `Person`).
 - `docs/robots.txt` y `docs/sitemap.xml` (una sola URL: la web es una página).
-- `docs/assets/og.jpg`: tarjeta al compartir el enlace, 1200×630 y por debajo de 300 KB (WhatsApp descarta las más pesadas).
-- Icono: la silueta rellena de la estrella de Gil (`assets/stickers/fars-estrella.jpg`) en naranja, PNG transparente (`favicon-32.png`, `favicon-48.png`); `apple-touch-icon.png` la lleva sobre el azul porque iOS pinta de negro lo transparente. La tarjeta (`og.jpg`) usa el logo FARS (`assets/stickers/fars-logo.png`). `favicon.svg` (la estrella genérica antigua) ya solo lo usan Paper y Sala.
+- `docs/assets/og.jpg`: imagen al compartir el enlace. Es **cuadrada y pequeña (400×400)** a propósito: las redes la muestran como miniatura junto al texto, no como banner. Por debajo de 300 KB (WhatsApp descarta las más pesadas). Al cambiarla, subir el `?v=` de `og:image` en `index.html`.
+- Icono: la silueta rellena de la estrella de Gil (`assets/stickers/fars-estrella.jpg`) en naranja, PNG transparente (`favicon-32.png`, `favicon-48.png`); `apple-touch-icon.png` la lleva sobre el azul porque iOS pinta de negro lo transparente. La imagen de compartir (`og.jpg`) lleva la misma estrella, en trazo y en naranja (el sticker tal cual, sin rellenar). `favicon.svg` (la estrella genérica antigua) ya solo lo usan Paper y Sala.
 - Paper y Sala (`docs/paper/`, `docs/sala/`) y la redirección `docs/taller/` mantienen `noindex`.
 - El contenido (títulos, biografía) lo pinta JavaScript desde `content/*.json`. Google ejecuta JavaScript, pero las redes sociales no: por eso la tarjeta lleva el texto fijo en catalán.
 
