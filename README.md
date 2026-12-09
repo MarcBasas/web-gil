@@ -37,7 +37,7 @@ Antes de publicar: `node tools/validate-content.mjs` y `node tests/run.cjs`.
 - `docs/index.html`: título y descripción (en catalán; `i18n.js` los cambia según el idioma), `canonical`, `robots` (indexable, `max-image-preview:large`), tarjeta Open Graph/Twitter y datos estructurados JSON-LD (`WebSite` y `Person`).
 - `docs/robots.txt` y `docs/sitemap.xml` (una sola URL: la web es una página).
 - `docs/assets/og.jpg`: tarjeta al compartir el enlace, 1200×630 y por debajo de 300 KB (WhatsApp descarta las más pesadas).
-- Icono (`favicon-32.png`, `favicon-48.png`, `apple-touch-icon.png`) y tarjeta: usan el logo FARS de Gil (`assets/stickers/fars-logo.png`) en naranja sobre el azul. `favicon.svg` (la estrella antigua) ya solo lo usan Paper y Sala.
+- Icono: la silueta rellena de la estrella de Gil (`assets/stickers/fars-estrella.jpg`) en naranja, PNG transparente (`favicon-32.png`, `favicon-48.png`); `apple-touch-icon.png` la lleva sobre el azul porque iOS pinta de negro lo transparente. La tarjeta (`og.jpg`) usa el logo FARS (`assets/stickers/fars-logo.png`). `favicon.svg` (la estrella genérica antigua) ya solo lo usan Paper y Sala.
 - Paper y Sala (`docs/paper/`, `docs/sala/`) y la redirección `docs/taller/` mantienen `noindex`.
 - El contenido (títulos, biografía) lo pinta JavaScript desde `content/*.json`. Google ejecuta JavaScript, pero las redes sociales no: por eso la tarjeta lleva el texto fijo en catalán.
 
