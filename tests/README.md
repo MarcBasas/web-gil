@@ -5,7 +5,7 @@ Solo para desarrollo: la web no depende de esta carpeta. Única dependencia: `pl
 ```
 cd tests && npm install          # una sola vez
 node tests/run.cjs               # todo, contra un servidor local sobre docs/
-BASE=https://marcbasas.github.io/web-gil node tests/run.cjs   # todo, contra la web publicada
+BASE=https://gilfarres.com node tests/run.cjs   # todo, contra la web publicada
 npx wrangler@4 dev               # en otra terminal: la web + la función en http://localhost:8787
 BASE=http://127.0.0.1:8787 node tests/run.cjs                  # todo, contra wrangler dev
 ```

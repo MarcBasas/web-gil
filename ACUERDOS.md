@@ -1,15 +1,15 @@
 # Acuerdos del proyecto · Web de Gil Farrés
 
-*Documento vivo. Estado a 9 de noviembre de 2026. Recoge lo que está decidido, lo que está hecho y lo que falta. La guía técnica (cómo editar, validar y publicar) está en el [README](README.md).*
+*Documento vivo. Estado a 9 de diciembre de 2026. Recoge lo que está decidido, lo que está hecho y lo que falta. La guía técnica (cómo editar, validar y publicar) está en el [README](README.md).*
 
 ## 1. El proyecto
 
 - **Qué es:** el portfolio web de Gil Farrés Hernàndez, artista de material y exposiciones (Igualada, Barcelona). Se parte de su portfolio en PDF y de su CV. Esos PDFs no se suben al repositorio.
 - **Quién:** Marc lo presenta a Gil y lo mantiene. La intención es que **Gil acabe editándolo él mismo** (ver el punto 6).
-- **Dónde está hoy:** GitHub Pages, con el repositorio **público**.
-  - Web: <https://marcbasas.github.io/web-gil/>
-  - Repositorio: <https://github.com/MarcBasas/web-gil> (rama `main`, se publica la carpeta `docs/`).
-- **Estado:** borrador para presentar. Las páginas llevan `noindex` para que Google no las indexe.
+- **Dónde está hoy:** **Cloudflare**, en la cuenta de Gil (plan gratuito), en **<https://gilfarres.com>**. El dominio lo compró Gil en Cloudflare; `www` y `http` redirigen a `https://gilfarres.com`. Se publica con `npx wrangler@4 deploy` (ver README).
+  - Repositorio: <https://github.com/MarcBasas/web-gil> (rama `main`), todavía **público**.
+  - GitHub Pages (<https://marcbasas.github.io/web-gil/>) sigue activo mientras el repo sea público; conviene desactivarlo para no tener dos copias.
+- **Estado:** publicada y abierta a Google desde el 9 de diciembre de 2026, con el visto bueno de Gil. Paper, Sala y `/taller/` conservan `noindex`.
 
 ## 2. Diseño elegido: Taller (el «Taulell»)
 
@@ -50,7 +50,7 @@ Las otras dos propuestas siguen en el repositorio, pero **quedan «mudas»**: na
 - **El castellano y el inglés los ha traducido Claude. Gil debe revisarlos**, sobre todo la biografía. Detalles que conviene que mire:
   - «Taulell» se traduce como **Tablero** y **Board**.
   - «Escenografia» se traduce como **Set design** en inglés.
-  - El título de la página es «Workshop» en inglés.
+  - El título y la descripción de la página (los que ve Google) están en los tres idiomas: «Artist, installations and set design» en inglés. Empiezan por «Artista» a propósito: «instal·lacions» a secas puede sonar a ingeniería. Conviene que Gil los revise.
   - La biografía en castellano va en masculino («Graduado»), porque su original dice «Graduat».
   - Los títulos de las obras («Omplint el buit», Rec.0, FARS) se dejan en el original.
 - **Qué idioma sale al entrar:** el `?lang=` de la dirección (útil para enviar un enlace en un idioma concreto), si no la última elección guardada en ese navegador, si no el idioma del navegador cuando es cat, es o en, y si no, inglés.
@@ -117,6 +117,8 @@ Estimación aproximada para las fases 2 a 4: **tres o cuatro sesiones** de traba
 
 ## 7. Hosting, privacidad y migración
 
+**Decidido y hecho (9 de diciembre de 2026): Cloudflare, en la cuenta de Gil.** Dominio `gilfarres.com` (Cloudflare Registrar, renovación automática). Worker con Static Assets, sin acceso por `workers.dev`. Reglas de redirección en el panel de Cloudflare (www a raíz, http a https). Quedan por hacer: pasar el repo a privado (y desactivar GitHub Pages), conectar Workers Builds para publicar al hacer push y dar de alta el sitio en Google Search Console. El texto de abajo es el análisis previo a la decisión; se conserva como historial.
+
 **Hoy:** GitHub Pages con el repositorio **público**. Cualquiera con el enlace puede ver las fotos, el correo y el usuario de Instagram de Gil, y descargar el contenido del repositorio.
 
 **Plan acordado:** cuando Gil empiece a usarlo profesionalmente, **pasar el repositorio a privado y mover el sitio a Vercel o Cloudflare**.
@@ -157,8 +159,11 @@ Estimación aproximada para las fases 2 a 4: **tres o cuatro sesiones** de traba
 - [ ] Que Gil elija qué fotos destacar en el tablero (hoy están las 42).
 - [ ] Decidir si se borran Paper y Sala (recomendado, cuando use la web en serio).
 - [ ] Construir el panel (fases 2 a 4) y confirmar el acceso por correo, sin cuenta de GitHub.
-- [ ] Elegir Vercel o Cloudflare (revisando términos de uso comercial) y planificar el paso a repositorio privado.
-- [ ] Quitar `noindex` al publicar de verdad.
+- [x] Elegir hosting: **Cloudflare** (hecho el 9 de diciembre de 2026, dominio `gilfarres.com`).
+- [ ] Pasar el repositorio a privado y desactivar GitHub Pages (antes de que Gil suba material nuevo).
+- [ ] Conectar Workers Builds (*Workers & Pages → web-gil → Settings → Builds*) para publicar al hacer `git push`.
+- [ ] Google Search Console: añadir `gilfarres.com` como propiedad de dominio, enviar `sitemap.xml` y pedir la indexación de la portada.
+- [x] Quitar `noindex` de la portada (hecho el 9 de diciembre de 2026).
 
 ## 10. Mapa del repositorio
 
@@ -171,11 +176,13 @@ tests/                  batería de pruebas (solo desarrollo; ver tests/README.m
 worker/                 función de Cloudflare (hoy solo /api/ping; aquí irá la API del panel)
 wrangler.jsonc          configuración de Cloudflare: sirve docs/ y worker/ en un solo origen
 docs/                   lo que se publica
-  index.html            Taller (la web)
+  index.html            Taller (la web), con SEO y tarjeta Open Graph en el <head>
+  robots.txt  sitemap.xml
   content/              los datos: site.json, projects.json, about.json
   assets/
     css/                base.css, viewer.css, taller.css
     js/                 data.js, i18n.js, taller.js, viewer.js, validate.mjs (reglas de validación), works.js (solo Paper y Sala)
+    og.jpg              tarjeta al compartir el enlace (1200×630)
     img/                fotos de proyectos y retrato
     stickers/           dibujos del fondo (fijos)
     fonts/              Jost (autoalojada)

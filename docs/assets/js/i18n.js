@@ -25,8 +25,8 @@
       filters_aria: 'Filtra les obres', lang_aria: 'Llengua', list_aria: 'Llista d’obres',
       prev: 'Anterior', next: 'Següent', close: 'Tanca', viewer_aria: 'Imatge ampliada',
       formation: 'Formació', experience: 'Experiència',
-      title: 'Gil Farrés · Taller',
-      desc: 'Taula de treball de Gil Farrés: instal·lacions, escenografia i la marca FARS.',
+      title: 'Gil Farrés · Artista, instal·lacions i escenografia',
+      desc: 'Instal·lacions artístiques, escenografia i la marca FARS. Obres com «Omplint el buit» i el Festival Rec.0. Igualada, Barcelona.',
       load_error: 'No s’ha pogut carregar el contingut. Torna-ho a provar d’aquí una estona.',
     },
     es: {
@@ -36,8 +36,8 @@
       filters_aria: 'Filtrar las obras', lang_aria: 'Idioma', list_aria: 'Lista de obras',
       prev: 'Anterior', next: 'Siguiente', close: 'Cerrar', viewer_aria: 'Imagen ampliada',
       formation: 'Formación', experience: 'Experiencia',
-      title: 'Gil Farrés · Taller',
-      desc: 'Mesa de trabajo de Gil Farrés: instalaciones, escenografía y la marca FARS.',
+      title: 'Gil Farrés · Artista, instalaciones y escenografía',
+      desc: 'Instalaciones artísticas, escenografía y la marca FARS. Obras como «Omplint el buit» y el Festival Rec.0. Igualada, Barcelona.',
       load_error: 'No se ha podido cargar el contenido. Inténtalo de nuevo dentro de un rato.',
     },
     en: {
@@ -47,8 +47,8 @@
       filters_aria: 'Filter the works', lang_aria: 'Language', list_aria: 'List of works',
       prev: 'Previous', next: 'Next', close: 'Close', viewer_aria: 'Enlarged image',
       formation: 'Education', experience: 'Experience',
-      title: 'Gil Farrés · Workshop',
-      desc: 'Gil Farrés’s worktable: installations, set design and the FARS label.',
+      title: 'Gil Farrés · Artist, installations and set design',
+      desc: 'Art installations, set design and the FARS label. Works include “Omplint el buit” and Festival Rec.0. Igualada, Barcelona.',
       load_error: 'The content could not be loaded. Please try again in a moment.',
     },
   };

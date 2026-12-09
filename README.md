@@ -18,15 +18,29 @@ python -m http.server 8000 --directory docs
 
 Abrir <http://localhost:8000/>. Con doble clic sobre el `.html` el navegador bloquea la carga de los datos y la tipografía (`file://`): hace falta el servidor.
 
-## Publicar en GitHub Pages
+## Publicar (Cloudflare, https://gilfarres.com)
 
-1. Subir el repositorio (el `.gitignore` deja fuera los PDFs: el CV lleva teléfono y fecha de nacimiento).
-2. En GitHub: **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch `main`, carpeta `/docs`**.
-3. A los pocos minutos estará en `https://<usuario>.github.io/<repo>/`.
+La web vive en la cuenta de Cloudflare de Gil (plan gratuito), como un Worker con *Static Assets*: `wrangler.jsonc` sirve `docs/` y `worker/index.mjs` atiende `/api/*`. Los dominios `gilfarres.com` y `www.gilfarres.com` están enlazados en `wrangler.jsonc` (`routes`) y no hay dirección `workers.dev`. El `.gitignore` deja fuera los PDFs (el CV lleva teléfono y fecha de nacimiento).
 
-`docs/.nojekyll` evita que GitHub procese la carpeta con Jekyll. Como todas las rutas son relativas, funciona igual en una subruta de repositorio que en un dominio propio. Para mover el sitio a Vercel o Cloudflare, ver [ACUERDOS.md](ACUERDOS.md#7-hosting-privacidad-y-migración).
+```powershell
+npx wrangler@4 login                                      # una vez, con un usuario con acceso a la cuenta de Gil
+$env:CLOUDFLARE_ACCOUNT_ID = "<id de la cuenta de Gil>"   # el ID no se guarda en el repo (es público)
+npx wrangler@4 deploy                                     # sube docs/ y el Worker
+```
 
-Las páginas llevan `noindex` mientras sea un borrador para presentar. Quitarlo (`<meta name="robots">` en `docs/index.html`) al publicarla de verdad.
+Antes de publicar: `node tools/validate-content.mjs` y `node tests/run.cjs`.
+
+**Reglas del panel de Cloudflare (no están en el repo):** *Rules → Redirect Rules*: «Redirect from WWW to root» (`www.gilfarres.com` a `gilfarres.com`, conserva `?lang=`) y «Redirect from HTTP to HTTPS». Historia de la decisión de hosting: [ACUERDOS.md](ACUERDOS.md#7-hosting-privacidad-y-migración).
+
+## SEO
+
+- `docs/index.html`: título y descripción (en catalán; `i18n.js` los cambia según el idioma), `canonical`, `robots` (indexable, `max-image-preview:large`), tarjeta Open Graph/Twitter y datos estructurados JSON-LD (`WebSite` y `Person`).
+- `docs/robots.txt` y `docs/sitemap.xml` (una sola URL: la web es una página).
+- `docs/assets/og.jpg`: tarjeta al compartir el enlace, 1200×630 y por debajo de 300 KB (WhatsApp descarta las más pesadas).
+- Icono (`favicon-32.png`, `favicon-48.png`, `apple-touch-icon.png`) y tarjeta: usan el logo FARS de Gil (`assets/stickers/fars-logo.png`) en naranja sobre el azul. `favicon.svg` (la estrella antigua) ya solo lo usan Paper y Sala.
+- Paper y Sala (`docs/paper/`, `docs/sala/`) y la redirección `docs/taller/` mantienen `noindex`.
+- El contenido (títulos, biografía) lo pinta JavaScript desde `content/*.json`. Google ejecuta JavaScript, pero las redes sociales no: por eso la tarjeta lleva el texto fijo en catalán.
+
 ## Paleta de Taller
 
 | Color | Valor | Uso |

@@ -4,6 +4,14 @@
   "name": "web-gil",
   "main": "worker/index.mjs",
   "compatibility_date": "2026-11-10",
+  // Dominio propio (la zona está en la cuenta de Cloudflare de Gil). Cloudflare crea el DNS y el certificado al desplegar.
+  // www se enlaza al mismo Worker para que exista en el DNS; la redirección a gilfarres.com es una Redirect Rule del panel (ver README).
+  "routes": [
+    { "pattern": "gilfarres.com", "custom_domain": true },
+    { "pattern": "www.gilfarres.com", "custom_domain": true }
+  ],
+  // Sin acceso directo por web-gil.<cuenta>.workers.dev: un solo sitio público (y, más adelante, un solo origen para Access).
+  "workers_dev": false,
   "assets": {
     // Un archivo que existe en docs/ se sirve sin invocar el Worker; lo demás pasa por worker/index.mjs.
     "directory": "./docs",

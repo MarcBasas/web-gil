@@ -3,11 +3,62 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Gil Farrés · Taller</title>
-  <meta name="description" content="Taula de treball de Gil Farrés: instal·lacions, escenografia i la marca FARS.">
-  <meta name="robots" content="noindex, nofollow">
+  <title>Gil Farrés · Artista, instal·lacions i escenografia</title>
+  <meta name="description" content="Instal·lacions artístiques, escenografia i la marca FARS. Obres com «Omplint el buit» i el Festival Rec.0. Igualada, Barcelona.">
+  <!-- Indexable. Una sola adreça canònica: l'idioma es tria per ?lang=, el navegador o la tria guardada, però el contingut és el mateix. -->
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://gilfarres.com/">
+  <!-- Dades estructurades (Google): qui és i on és. Només dades que ja són públiques a la web. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://gilfarres.com/#web",
+        "url": "https://gilfarres.com/",
+        "name": "Gil Farrés",
+        "inLanguage": ["ca", "es", "en"],
+        "publisher": { "@id": "https://gilfarres.com/#gil" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://gilfarres.com/#gil",
+        "name": "Gil Farrés Hernàndez",
+        "alternateName": "Gil Farrés",
+        "url": "https://gilfarres.com/",
+        "image": "https://gilfarres.com/assets/img/gil-retrat.jpg",
+        "description": "Artista d’Igualada, graduat en Arts i Disseny a l’Escola Massana. Treballa en instal·lacions i escenografia, i és al darrere de la marca FARS.",
+        "knowsAbout": ["Installation art", "Set design"],
+        "address": { "@type": "PostalAddress", "addressLocality": "Igualada", "addressRegion": "Barcelona", "addressCountry": "ES" },
+        "alumniOf": { "@type": "EducationalOrganization", "name": "Escola Massana", "address": { "@type": "PostalAddress", "addressLocality": "Barcelona", "addressCountry": "ES" } },
+        "sameAs": ["https://www.instagram.com/gfars_/"]
+      }
+    ]
+  }
+  </script>
+  <!-- Targeta en compartir l'enllaç (WhatsApp, Instagram, iMessage, Slack...). Les xarxes no executen JS: text en català, l'original.
+       Les adreces han de ser absolutes. La imatge (1200×630) és assets/og.jpg: mantenir-la per sota de 300 KB (WhatsApp la descarta). Si es canvia la imatge o el text, pujar el «?v=» perquè les xarxes la tornin a llegir. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Gil Farrés">
+  <meta property="og:title" content="Gil Farrés · Artista, instal·lacions i escenografia">
+  <meta property="og:description" content="Instal·lacions artístiques, escenografia i la marca FARS. Obres com «Omplint el buit» i el Festival Rec.0. Igualada, Barcelona.">
+  <meta property="og:url" content="https://gilfarres.com/">
+  <meta property="og:image" content="https://gilfarres.com/assets/og.jpg?v=2">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Gil Farrés, artista. Instal·lacions i escenografia, amb el logotip de FARS en taronja sobre blau.">
+  <meta property="og:locale" content="ca_ES">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#2a44cf">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <!-- Icono: el logo FARS de Gil (assets/stickers/fars-logo.png) en naranja sobre el azul. Google pide un múltiplo de 48 px.
+       favicon.svg (la estrella antigua) ya solo lo usan Paper y Sala. -->
+  <link rel="icon" href="assets/favicon-48.png" type="image/png" sizes="48x48">
+  <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/base.css">
   <link rel="stylesheet" href="assets/css/viewer.css">
